@@ -2781,3 +2781,51 @@ table {
     left: -17px;
   }
 }
+
+/* Free and Premium plan cards and homepage FAQ (added 2026-11-19) */
+.plans-section,
+.faq-section {
+  background: #020504;
+}
+
+.plan-card {
+  min-height: 0;
+  text-align: left;
+}
+
+.plan-card h3 {
+  color: var(--ink);
+}
+
+.plan-card ul {
+  margin: 0.7rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.91rem;
+  line-height: 1.5;
+}
+
+.plan-card li + li {
+  margin-top: 0.45rem;
+}
+
+.plans-links {
+  max-width: none;
+  margin-top: 1.6rem;
+  text-align: center;
+}
+
+.plans-links a,
+.faq-section .faq-item a {
+  color: var(--green);
+}
+
+.faq-section .faq-list {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.faq-section .faq-item p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}

@@ -178,6 +178,17 @@ Motion suggests an instrument powering on:
 All nonessential motion is contained in
 `@media (prefers-reduced-motion: no-preference)`.
 
+### Plan cards and homepage FAQ (added 2026-11-19)
+
+- `.plan-grid` / `.plan-card` reuse `.feature-grid` and `.feature-card` for the
+  Free, Premium and Price blocks, with left-aligned text, a bullet list and no
+  icon or fixed height.
+- `.faq-section` shows the `.faq-list` / `.faq-item` accordion on the homepage.
+  Guide pages keep their existing scoped FAQ styles. FAQ text must match its
+  `FAQPage` JSON-LD.
+- The footer carries a second `.footer-guides` row, "About the app", linking
+  the iPhone, Android, and Google Maps and Waze pages.
+
 ## 7. Accessibility
 
 - Every page includes a visible-on-focus skip link.

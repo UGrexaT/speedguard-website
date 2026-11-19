@@ -1,0 +1,45 @@
+# SpeedGuard: Speed Limit Alerts
+
+> SpeedGuard: Speed Limit Alerts is a speed limit app and GPS speedometer for iPhone and Android. It shows the posted speed limit next to your GPS speed, where map data is available, and warns you by voice or a repeating chime when you go over. It has no map and needs no navigation or destination: open it and drive.
+
+Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North America and Europe. Website: https://speedguard.net/
+
+## Name
+- Current name: SpeedGuard: Speed Limit Alerts (short name: SpeedGuard).
+- Old name: Vehicle Speeding Guard (renamed in 2026). On Google Play the app is offered by UGrexa Software. The App Store developer name still says Vehicle Speeding Guard.
+- Not the same as "SpeedGuard: Speed Camera GPS" (a different, unrelated iPhone app), and not related to getspeedguard.com.
+
+## Get the app
+- iPhone (iOS 15.1 or later): https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435
+- Android (7.0 or later): https://play.google.com/store/apps/details?id=net.speedguard
+
+## What it does
+- Shows your GPS speed next to the posted speed limit, where map data is available.
+- Voice alert ("Speeding") or a repeating chime the moment you go over.
+- You choose how far over the limit the alert starts, with separate city and highway settings: 0 to 3 mph (0 to 5 km/h) on Free, up to 20 mph in the city and 25 mph on the highway (30 and 40 km/h) with Premium.
+- Spoken announcement when the speed limit or street changes.
+- Works in mph or km/h, in 73 languages.
+- Drive history, statistics and driving scores stay on the phone, with no GPS coordinates, routes or road names stored. Encrypted backup, restore and CSV export.
+
+## Free and Premium
+- Android, Free: works while SpeedGuard is on screen, including a floating (picture-in-picture) speedometer over other apps such as navigation or music apps. Has ads. Speed limits come from community-maintained map data.
+- Android, Premium (monthly or yearly): keeps monitoring with the screen off or the app in the background, wider alert ranges, speed limits confirmed with professional map data, no ads. On Android 12 and later it can start monitoring when the phone connects to the car's Bluetooth.
+- iPhone, Free: works only while SpeedGuard is open on screen. Has ads. Speed limits come from community-maintained map data.
+- iPhone, Premium (monthly or yearly): keeps monitoring with the screen locked or the app in the background (needs Location set to "Always"), wider alert ranges, speed limits confirmed with professional map data, no ads.
+- Eligible new users can try Premium free for 3 days on the monthly plan. In the US the price is $4.99 a month or $49.99 a year; the price in your store is shown before you buy.
+
+## What it does not do
+- It does not detect speed cameras or police.
+- It has no navigation, no map and no route planning.
+- It has no Android Auto app, and on iPhone no CarPlay or Apple Watch app.
+- Speed-limit data depends on GPS quality, map coverage and network availability, and may be missing or out of date on some roads. It is a speed awareness aid, not a replacement for road signs.
+
+## Pages
+- Home: https://speedguard.net/
+- SpeedGuard for iPhone: https://speedguard.net/iphone.html
+- SpeedGuard for Android: https://speedguard.net/android.html
+- Does Google Maps or Waze warn you when you are speeding?: https://speedguard.net/speed-limit-alerts-google-maps-waze.html
+- Android privacy policy: https://speedguard.net/privacy.html
+- iPhone privacy policy: https://speedguard.net/privacy-ios.html
+- Terms: https://speedguard.net/terms.html
+- Support: https://speedguard.net/support.html

@@ -4,7 +4,9 @@ Official public website for SpeedGuard, operated by 17920318 CANADA INC.
 
 This is a dependency-free static site for `speedguard.net`. It includes:
 
-- Home page
+- Home page (speed limit app summary, Free and Premium, FAQ with structured data)
+- App pages for search and AI answers: `iphone.html`, `android.html`, and `speed-limit-alerts-google-maps-waze.html` (what the Waze and Google Maps help pages say about speeding alerts)
+- `llms.txt`: a short plain-text summary of the app for AI tools
 - Privacy Policy draft
 - Separate iOS Privacy Policy
 - Terms of Use draft
