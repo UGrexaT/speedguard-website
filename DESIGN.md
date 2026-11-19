@@ -93,7 +93,7 @@ The hero title uses a two-level lockup: “Vehicle” is smaller and
 
 - Sticky translucent near-black surface with a thin green light line.
 - Compact circular speedometer mark and two-line product wordmark.
-- Primary navigation preserves Home, Privacy, iOS Privacy, Terms, and Support.
+- Primary navigation: Home, iPhone, Android, Google Maps & Waze, and Support (owner, 2026-11-19: the app pages belong in the header). Privacy, iOS Privacy and Terms are in every page footer.
 - Google Play and the App Store are presented as paired navigation actions.
 - At `980px` and below, links move into the existing accessible menu.
 
