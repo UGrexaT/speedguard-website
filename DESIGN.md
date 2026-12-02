@@ -158,10 +158,10 @@ The hero title uses a two-level lockup: “Vehicle” is smaller and
 - Every fine names its scale: "on the ticket" (Schedule 43 set fine plus
   surcharge and costs) or "if convicted" (HTA s.128(14)). Facts come only
   from the social project's `producer/FACTS.md` and its cited sources.
-- Guide links appear in three `footer-guides` rows (Ontario driving guides,
-  Speed limits in map apps, About the app) on the home page and on every guide
-  and app page.
-- `guides.html` is a plain index of every guide in two groups, built from the
+- Guide links appear in four `footer-guides` rows (Ontario driving guides, US
+  and UK guides, Speed limits in map apps, About the app) on the home page and
+  on every English guide and app page.
+- `guides.html` is a plain index of every guide in three groups, built from the
   `related-guides` list style. It has no FAQ.
 - Map figures (`map-figure`) show a simplified SVG map in a guide: first on the
   Highway 401 page, after the list on the 110 km/h page (`map-figure-tall`, at
@@ -169,14 +169,32 @@ The hero title uses a two-level lockup: “Vehicle” is smaller and
   sideways on narrow phones so its labels stay readable. The SVG and PNG maps
   in `maps/` are written by `node tools/build-maps.mjs`, which holds the
   highway data in one place. `share.png` is the default link-preview image;
-  the two map pages use their own map PNG.
+  the map pages use their own map PNG.
+- The US map is a tile grid: one square per state, coloured by the highest
+  posted limit. `node tools/build-us-map.mjs` writes it and holds its data.
+- The UK calculator (`uk-speeding-calculator.js`) reuses the `calc` classes.
 - A five-part route strip (`route-segments-five`) stacks below 980px.
+
+### Languages
+
+- English pages sit in the root, German pages in `de/`, French pages in `fr/`.
+  File names are in the language of the page.
+- Pages with counterparts carry the same four `hreflang` links (en, de, fr,
+  x-default = English) and a "Languages" row in the footer.
+- German and French pages have their own short menu, a link to the English
+  page, and store links with `hl=de` or `hl=fr`. The menu button reads its
+  words from `data-label-open` and `data-label-close`.
+- Copy is formal (Sie, vous) and uses the app's own wording in that language.
+  Privacy translations say that the English version is the official one.
+- `404.html` uses root-absolute links because it is also shown for missing
+  pages inside `de/` and `fr/`.
 
 ### Store links and visit counter
 
 - Every visible Google Play and App Store link carries a source tag for its
   page group: `app` (home, app, support and legal pages), `maps` (map-app
-  guides) or `ontario` (Ontario guides). JSON-LD keeps the clean store URLs.
+  guides), `ontario` (Ontario guides), `us`, `uk`, `de` or `fr`. JSON-LD keeps
+  the clean store URLs.
 - Each page except `404.html` ends its `<head>` with the Cloudflare Web
   Analytics beacon (no cookies).
 

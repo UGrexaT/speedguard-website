@@ -49,6 +49,10 @@ Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North Ame
 - 110 km/h highways in Ontario: https://speedguard.net/ontario-110-km-h-highways.html
 - Ontario demerit points: https://speedguard.net/ontario-demerit-points.html
 - Driving in Ontario for newcomers: https://speedguard.net/driving-in-ontario-newcomers.html
+- US speed limits by state (map and table): https://speedguard.net/speed-limit-by-state.html
+- UK speeding fines, points and calculator: https://speedguard.net/uk-speeding-fines.html
+- German version (Deutsch): https://speedguard.net/de/
+- French version (Français): https://speedguard.net/fr/
 - Android privacy policy: https://speedguard.net/privacy.html
 - iPhone privacy policy: https://speedguard.net/privacy-ios.html
 - Terms: https://speedguard.net/terms.html

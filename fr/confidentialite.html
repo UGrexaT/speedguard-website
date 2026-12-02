@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité | SpeedGuard</title>
+  <meta name="description" content="Politique de confidentialité des applications SpeedGuard Android et iOS : localisation, analyses, diagnostics, publicité et données d’abonnement.">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6794127435">
+  <link rel="canonical" href="https://speedguard.net/fr/confidentialite.html">
+  <link rel="alternate" hreflang="en" href="https://speedguard.net/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://speedguard.net/de/datenschutz.html">
+  <link rel="alternate" hreflang="fr" href="https://speedguard.net/fr/confidentialite.html">
+  <link rel="alternate" hreflang="x-default" href="https://speedguard.net/privacy.html">
+  <meta property="og:title" content="Politique de confidentialité de SpeedGuard">
+  <meta property="og:description" content="Comment SpeedGuard traite les informations dans ses applications Android et iOS.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://speedguard.net/fr/confidentialite.html">
+  <meta property="og:image" content="https://speedguard.net/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Politique de confidentialité de SpeedGuard">
+  <meta name="twitter:description" content="Comment SpeedGuard traite les informations dans ses applications Android et iOS.">
+  <meta name="twitter:image" content="https://speedguard.net/share.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .privacy-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-top: 1.4rem;
+    }
+
+    .privacy-summary div {
+      min-width: 0;
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+    }
+
+    .privacy-summary strong {
+      display: block;
+      margin-bottom: 0.3rem;
+      color: var(--text);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .privacy-summary span {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .policy-note {
+      margin-top: 1rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid rgba(54, 211, 153, 0.3);
+      border-left: 3px solid var(--green);
+      border-radius: var(--radius);
+      background: rgba(54, 211, 153, 0.06);
+    }
+
+    .policy-note p {
+      margin-top: 0;
+      color: var(--text);
+    }
+
+    .platform-policy-link {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem 1.25rem;
+      margin-top: 1rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid rgba(104, 216, 255, 0.28);
+      border-radius: var(--radius);
+      background: rgba(104, 216, 255, 0.07);
+    }
+
+    .platform-policy-link p {
+      margin: 0;
+      color: var(--text);
+    }
+
+    .platform-policy-link a {
+      flex: 0 0 auto;
+      font-weight: 900;
+    }
+
+    .legal-content {
+      min-width: 0;
+    }
+
+    .data-table-wrap {
+      width: 100%;
+      max-width: 100%;
+      margin-top: 1rem;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .data-table {
+      width: 100%;
+      min-width: 680px;
+      border-collapse: collapse;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .data-table caption {
+      padding: 1rem;
+      color: var(--text);
+      font-weight: 900;
+      text-align: left;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 0.85rem 1rem;
+      border-top: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .data-table th {
+      color: var(--text);
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .data-table tbody th {
+      font-size: 0.9rem;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .status-no,
+    .status-yes {
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .status-no {
+      color: var(--green-strong);
+    }
+
+    .status-yes {
+      color: var(--text);
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .platform-card {
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+    }
+
+    .platform-card h3 {
+      margin-top: 0;
+    }
+
+    .platform-card p {
+      margin-top: 0.65rem;
+    }
+
+    .policy-links a {
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 840px) {
+      .privacy-summary,
+      .platform-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .privacy-summary {
+        gap: 0.6rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .content-page {
+        padding-top: 40px;
+      }
+
+      .data-table-wrap {
+        margin-right: -0.25rem;
+      }
+    }
+  </style>
+  <!-- Cloudflare Web Analytics (no cookies) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "48ad3c85be33446488dc4461e764b59f"}'></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="Accueil SpeedGuard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <path d="M5.5 20a10.5 10.5 0 0 1 21 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="m7.8 14.5 2 1m4-5.1.7 2.1m5.2-1.6-1 2m4.9 2.8-2 1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M16 20l6.3-7.1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="16" cy="20" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-copy"><span>Speed</span><strong>Guard</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span data-nav-label data-label-open="Menu" data-label-close="Fermer">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="google-maps-limitation-de-vitesse.html">Google Maps</a>
+        <a href="apple-plans-limitation-de-vitesse.html">Apple Plans</a>
+        <a href="waze-limitation-de-vitesse.html">Waze</a>
+        <a href="assistance.html">Assistance</a>
+        <a href="../privacy.html" lang="en" hreflang="en">English</a>
+        <a class="nav-store" href="https://play.google.com/store/apps/details?id=net.speedguard&amp;hl=fr&amp;referrer=utm_source%3Dweb%26utm_medium%3Dorganic%26utm_campaign%3Dseo-fr" aria-label="Télécharger SpeedGuard sur Google Play">Google Play</a>
+        <a class="nav-store nav-store-app" href="https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435?pt=129214629&amp;ct=web-fr&amp;mt=8" aria-label="Télécharger SpeedGuard dans l’App Store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="content-page">
+    <div class="wrap">
+      <header class="page-header">
+        <p class="eyebrow">iOS &amp; Android</p>
+        <h1>Politique de confidentialité</h1>
+        <p class="page-meta">Date d’entrée en vigueur&nbsp;: 14 septembre 2026</p>
+        <p class="page-meta">Cette traduction est fournie à titre d’information. Seule la <a href="../privacy.html">version anglaise</a> fait foi.</p>
+        <p class="lead">La présente politique de confidentialité explique comment SpeedGuard («&nbsp;SpeedGuard&nbsp;», «&nbsp;nous&nbsp;», «&nbsp;notre&nbsp;» ou «&nbsp;nos&nbsp;») traite les informations lorsque vous utilisez l’application mobile SpeedGuard sur iOS ou Android.</p>
+        <div class="platform-policy-link">
+          <p>Vous cherchez la politique rédigée spécifiquement pour l’application iOS&nbsp;?</p>
+          <a href="confidentialite-iphone.html">Consulter la politique de confidentialité iOS</a>
+        </div>
+        <section class="privacy-summary" aria-label="Résumé de la confidentialité">
+          <div>
+            <strong>Aucune vente</strong>
+            <span>Nous ne vendons ni données personnelles ni données personnelles sensibles.</span>
+          </div>
+          <div>
+            <strong>Aucune publicité basée sur la localisation</strong>
+            <span>La localisation sert au suivi et à la recherche des limitations de vitesse, jamais au ciblage publicitaire.</span>
+          </div>
+          <div>
+            <strong>Pistage sur iOS</strong>
+            <span>L’application iOS ne piste pas les utilisateurs et ne demande pas l’autorisation ATT.</span>
+          </div>
+        </section>
+      </header>
+
+      <div class="legal-layout">
+        <aside class="toc" aria-label="Sections de la politique de confidentialité">
+          <p>Sections</p>
+          <a href="#operator">Développeur et contact</a>
+          <a href="#data">Données que nous traitons</a>
+          <a href="#linked">Données associées et pistage</a>
+          <a href="#monitoring">Localisation et suivi</a>
+          <a href="#platforms">Différences entre plateformes</a>
+          <a href="#providers">Prestataires de services</a>
+          <a href="#retention">Conservation</a>
+          <a href="#choices">Vos choix</a>
+          <a href="#deletion">Accès et suppression</a>
+          <a href="#safeguards">Garanties et transferts</a>
+          <a href="#children">Enfants</a>
+          <a href="#policies">Politiques de tiers</a>
+        </aside>
+
+        <article class="legal-content">
+          <section id="operator">
+            <h2>1. Développeur et contact pour la confidentialité</h2>
+            <p>Développeur / entité juridique&nbsp;: <strong>17920318 CANADA INC.</strong></p>
+            <p>Les questions relatives à la confidentialité, les demandes d’accès et les demandes de suppression peuvent être envoyées à <a href="mailto:info@vehiclespeedingguard.com">info@vehiclespeedingguard.com</a>.</p>
+          </section>
+
+          <section id="data">
+            <h2>2. Informations que nous collectons ou traitons</h2>
+            <p>Les données que SpeedGuard traite dépendent des fonctionnalités que vous utilisez, de votre niveau d’abonnement, de votre plateforme, des autorisations que vous accordez et de l’activation ou non de services facultatifs pour la version de l’application.</p>
+
+            <h3>Localisation précise et mesures de conduite</h3>
+            <p>Une fois que vous avez accordé l’autorisation de localisation et démarré le suivi, ou, sur Android, lorsque la voiture que vous avez sélectionnée se connecte après que vous avez explicitement activé le suivi automatique par Bluetooth, SpeedGuard peut traiter la latitude, la longitude, la vitesse GPS ou des mesures dérivées de la vitesse, le cap, la précision du GPS, des horodatages et une courte trace récente de localisation. Nous utilisons ces mesures pour afficher la vitesse, identifier la route actuelle, rechercher les informations de limitation de vitesse, évaluer les seuils d’alerte, fournir des alertes ou des annonces, assurer une continuité de courte durée pendant une session, et récupérer ou arrêter en toute sécurité une session active.</p>
+
+            <h3>Identifiants d’installation et d’appareil</h3>
+            <p>SpeedGuard et les SDK qui y sont intégrés peuvent créer ou recevoir des identifiants d’installation ou d’appareil aléatoires et pseudonymes. Des identifiants différents sont utilisés à des fins différentes&nbsp;: un jeton d’installation aléatoire et une preuve Firebase App Check protègent les services de SpeedGuard et servent au diagnostic et à la limitation du débit des requêtes&nbsp;; des identifiants Firebase servent aux analyses et aux diagnostics configurés&nbsp;; un identifiant d’utilisateur d’application RevenueCat sert aux abonnements et aux droits d’accès&nbsp;; et des identifiants d’appareil liés à la publicité peuvent servir à la diffusion et à la mesure des publicités destinées aux utilisateurs éligibles de la version gratuite. Sur iOS, tout usage publicitaire de ce type est limité à la publicité non personnalisée et n’est pas utilisé pour le pistage (tracking). Ces identifiants ne sont pas votre nom, et SpeedGuard n’exige aucun compte dans l’application.</p>
+
+            <h3>Interaction avec le produit et analyses d’usage</h3>
+            <p>Lorsqu’elles sont activées après l’étape d’acceptation de l’accord ou d’accueil de l’application, les analyses figurant sur une liste d’autorisation peuvent inclure les affichages d’écran, les événements de démarrage et d’arrêt du suivi, l’utilisation de l’application ou de ses fonctionnalités, les événements de lancement d’un achat et de restauration, le niveau d’abonnement, la version de l’application et des paramètres d’événement bornés. Nous utilisons ces informations pour faire fonctionner les fonctionnalités, comprendre l’usage du produit, améliorer l’application et diagnostiquer les défaillances. Les analyses de produit n’incluent pas intentionnellement la localisation précise, les noms de rues, les traces d’itinéraire, les textes libres, les jetons App Check, les jetons d’appareil ni les identifiants de client RevenueCat.</p>
+
+            <h3>Informations sur les achats et les abonnements</h3>
+            <p>L’App Store d’Apple et StoreKit sur iOS, Google Play Billing sur Android, ainsi que RevenueCat traitent les achats et les abonnements. SpeedGuard peut recevoir des identifiants de produit, des informations de produit localisées, l’état des droits d’accès et de l’abonnement, le type d’essai ou de période d’introduction, l’état d’expiration et de renouvellement, la boutique, les résultats de restauration, des liens de gestion et des événements du Customer Center. Nous utilisons ces informations pour finaliser ou restaurer des achats, débloquer les fonctionnalités Premium, afficher l’état de l’abonnement et assurer l’assistance liée aux achats. SpeedGuard ne reçoit pas le numéro complet de votre carte de paiement.</p>
+
+            <h3>Données de plantage, de performance et autres données de diagnostic</h3>
+            <p>Lorsqu’ils sont configurés et activés, Firebase Crashlytics et les services associés peuvent traiter les plantages, les défaillances non fatales, les journaux, les informations de performance ou de fiabilité, la version de l’application, le modèle de l’appareil, la version du système d’exploitation, les horodatages des requêtes, l’adresse IP et un contexte technique similaire. SpeedGuard utilise ces informations pour le fonctionnement de l’application, la sécurité, la prévention des abus, le débogage, la surveillance des performances et les analyses. Nous n’incluons pas intentionnellement d’historique d’itinéraire précis dans les analyses ni dans les événements de plantage.</p>
+
+            <h3>Données de diffusion et d’interaction publicitaires</h3>
+            <p>Les utilisateurs éligibles de la version gratuite peuvent recevoir une bannière publicitaire lorsque la publicité est activée et que la User Messaging Platform (UMP) de Google autorise une demande de publicité. Google AdMob peut traiter l’adresse IP, des informations de base sur l’appareil et le réseau, des identifiants aléatoires ou publicitaires lorsque cela est permis, des informations sur les demandes et la diffusion de publicités, ainsi que les affichages, les clics ou d’autres interactions avec les publicités. Ces informations servent à diffuser et à mesurer la publicité de la version gratuite. L’application iOS demande uniquement des publicités non personnalisées et refuse les signaux relatifs au stockage publicitaire, aux données utilisateur publicitaires, à la mesure et à la personnalisation. Les utilisateurs Premium ne voient pas de publicités.</p>
+
+            <h3>Android uniquement&nbsp;: résumés de trajets locaux et événements facultatifs</h3>
+            <p>L’application Android peut enregistrer localement des résumés de trajets terminés, comprenant des horodatages, la durée, des estimations de distance et de vitesse, le temps à l’arrêt et sans GPS, la couverture et le respect des limitations affichées, le nombre estimé d’événements de conduite et un score de conduite lorsqu’il est calculable. Ces résumés ne contiennent ni coordonnées, ni traces d’itinéraire, ni noms de rues, et ne sont pas synchronisés avec les services backend de SpeedGuard. Ils restent sur votre appareil, sauf si vous choisissez de les exporter ou de les partager, ou si vous activez explicitement les rapports de conduite automatiques décrits ci-dessous.</p>
+            <p>Si le SDK TikTok App Events est activé dans une version Android, il peut traiter les événements d’installation, de lancement et de rétention de l’application, des événements d’application figurant sur une liste d’autorisation, des identifiants publicitaires ou d’appareil, ainsi que des événements d’achat ou d’abonnement, à des fins de mesure publicitaire et d’optimisation de campagnes. SpeedGuard n’envoie pas intentionnellement à TikTok d’adresses e-mail, de numéros de téléphone, d’identifiants d’utilisateur externes, d’historique d’itinéraire précis ni de données routières issues de la localisation. <strong>L’application iOS n’intègre pas TikTok.</strong></p>
+
+            <h3>Android uniquement&nbsp;: suivi automatique facultatif par Bluetooth</h3>
+            <p>Les utilisateurs Premium sur des appareils Android compatibles peuvent sélectionner une voiture associée et choisir le suivi automatique. Cela exige l’accès aux appareils à proximité et l’association à un appareil compagnon Android, en plus de l’accès à la localisation nécessaire au suivi. Avec les autorisations requises, la connexion Bluetooth d’une voiture peut démarrer le suivi même lorsque l’application est fermée ou que l’écran est éteint. Le suivi GPS n’est pas maintenu actif uniquement pour attendre la connexion d’une voiture. Le suivi automatique s’arrête lorsque la voiture est déconnectée depuis deux minutes et que de nouvelles mesures GPS confirment une minute d’immobilité. Si le GPS ne peut pas le confirmer, le suivi continue et un rappel d’arrêt apparaît après cinq minutes de déconnexion.</p>
+            <p>L’identité et le nom Bluetooth de la voiture sélectionnée, l’heure des connexions et l’état de blocage du redémarrage pour le trajet restent sur votre téléphone et ne figurent ni dans les analyses, ni dans les résumés de trajets, ni dans les rapports de conduite automatiques. «&nbsp;I'm a passenger&nbsp;» arrête le suivi, écarte le trajet automatique en cours de l’historique des trajets terminés et des rapports, et empêche le redémarrage pendant ce déplacement. Le retrait de la voiture sélectionnée ou la réinitialisation des paramètres de l’application désactive l’automatisation Bluetooth et supprime l’association de la voiture. Les informations relatives au traitement standard de la localisation et à la recherche des limitations de vitesse continuent de s’appliquer pendant une session de suivi automatique.</p>
+
+            <h3>Android uniquement&nbsp;: sauvegarde privée, transfert et exportation CSV</h3>
+            <p>Les utilisateurs Android peuvent exporter manuellement les résumés de trajets terminés et les paramètres portables sous forme de sauvegarde chiffrée protégée par une phrase secrète de leur choix, et importer cette sauvegarde sur un autre téléphone Android. SpeedGuard ne reçoit ni la sauvegarde ni la phrase secrète et ne peut pas récupérer une phrase secrète oubliée. Les sauvegardes excluent les données de suivi actif, les coordonnées, les itinéraires, les données GPS brutes, les noms de rues, les identifiants de connexion, les abonnements, les autorisations, l’acceptation des consentements ou des accords, la configuration des rapports de conduite automatiques et l’association Bluetooth de la voiture. Les trajets nouvellement importés ne sont pas envoyés par les rapports de conduite automatiques.</p>
+            <p>Les utilisateurs peuvent aussi exporter un fichier CSV non chiffré contenant leurs statistiques de trajets dérivées. Toute personne qui reçoit ce CSV peut le lire. Le sélecteur de fichiers et la feuille de partage d’Android vous permettent de choisir la destination des fichiers, y compris un fournisseur de stockage en nuage ou une autre application. Ces fournisseurs et destinataires contrôlent leurs copies selon leurs propres conditions et pratiques de confidentialité, et SpeedGuard ne peut pas supprimer ces copies lorsque l’historique local est supprimé, que les données de l’application sont effacées ou que l’application est désinstallée. Les fichiers d’exportation temporaires non partagés sont supprimés en cas d’annulation&nbsp;; les fichiers temporaires remis à une autre application sont nettoyés après 24 heures, au prochain démarrage de SpeedGuard ou à la prochaine création d’une exportation.</p>
+
+            <h3>Rapports de conduite automatiques facultatifs</h3>
+            <p>Les utilisateurs Android Premium peuvent choisir d’envoyer à un destinataire confirmé un e-mail quotidien contenant les totaux de la veille et des statistiques dérivées compactes pour chaque trajet. La configuration exige une adresse e-mail de destinataire, un libellé de véhicule ou de conducteur, un fuseau horaire IANA, un code PIN de contrôle local à l’appareil et une acceptation propre à cette fonctionnalité. Nous confirmons le contrôle de l’adresse e-mail, mais nous ne vérifions ni l’identité du destinataire, ni son lien de parenté, ni son rôle d’employeur, ni son pouvoir légal, ni sa relation avec le conducteur. La personne qui configure les rapports est responsable d’obtenir tout consentement ou toute autorisation exigés par la loi.</p>
+            <p>S’ils sont activés, les services de rapports de SpeedGuard peuvent traiter l’adresse e-mail chiffrée du destinataire&nbsp;; une valeur d’adresse calculée avec une clé, utilisée pour la recherche et le blocage d’envoi&nbsp;; le libellé et le fuseau horaire sélectionnés&nbsp;; un identifiant d’installation aléatoire propre aux rapports&nbsp;; des valeurs hachées ou calculées avec une clé servant à l’autorisation, à la déduplication, à la récupération, à la confirmation et à la prévention des abus&nbsp;; les informations de droit d’accès RevenueCat&nbsp;; et des valeurs de trajet dérivées figurant sur une liste d’autorisation, telles que les heures, la durée, la distance, des estimations de vitesse en mouvement, la couverture GPS et des limitations de vitesse fiables, le respect des limitations, le score, la confiance et le nombre estimé d’événements. L’état de distribution et des métadonnées limitées du prestataire sont traités pour envoyer les e-mails de rapport, en bloquer l’envoi et en garder une trace d’audit.</p>
+            <p>Les rapports de conduite automatiques n’envoient ni n’incluent de coordonnées, de traces d’itinéraire, d’échantillons GPS bruts, de noms de rues, de cartes ni de localisation en direct. Les rapports ne constituent pas un pistage continu, et SpeedGuard ne fournit ni compte de destinataire, ni tableau de bord de flotte, ni vue des trajets entre appareils. Les rapports ne commencent qu’après la confirmation de l’adresse e-mail, sont envoyés vers 7 h 00 dans le fuseau horaire configuré pour la journée locale précédente, et sont ignorés les jours sans trajet terminé éligible. Le destinataire confirmé peut se désabonner et peut recevoir un lien de récupération du code PIN.</p>
+            <p>Effacer les données de l’application ou désinstaller SpeedGuard supprime les commandes de rapport locales et les données en file d’attente sur cet appareil, mais ne constitue pas en soi une demande de suppression d’un abonnement aux rapports en nuage déjà configuré. Utilisez, si possible, la commande protégée de suppression dans le nuage de l’application avant d’effacer les données ou de désinstaller. Un destinataire peut utiliser le lien de désabonnement d’un e-mail de rapport pour arrêter les messages futurs.</p>
+          </section>
+
+          <section id="linked">
+            <h2>3. Données associées, pistage et déclaration de l’App Store iOS</h2>
+            <p>Le manifeste de confidentialité iOS actuel déclare que l’historique des achats est associé à l’utilisateur pour le fonctionnement de l’application. La localisation précise, l’identifiant de l’appareil, l’interaction avec le produit, les données de plantage, les données de performance, les autres données de diagnostic et les données publicitaires sont déclarés comme non associés à l’utilisateur. Aucune catégorie iOS déclarée n’est utilisée pour le pistage.</p>
+            <section class="data-table-wrap" aria-label="Tableau défilant de la déclaration de confidentialité de l’App Store iOS" tabindex="0">
+              <table class="data-table">
+                <caption>Catégories actuelles de confidentialité de l’App Store iOS</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Catégorie de données</th>
+                    <th scope="col">Associée à l’utilisateur</th>
+                    <th scope="col">Utilisée pour le pistage</th>
+                    <th scope="col">Finalités déclarées</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Localisation précise</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Identifiant de l’appareil</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application, analyses, publicité de tiers</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Interaction avec le produit</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application, analyses</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Historique des achats</th>
+                    <td class="status-yes">Oui</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Données de plantage</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application, analyses</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Données de performance</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application, analyses</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Autres données de diagnostic</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Fonctionnement de l’application, analyses</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Données publicitaires</th>
+                    <td class="status-no">Non</td>
+                    <td class="status-no">Non</td>
+                    <td>Publicité de tiers</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+            <div class="policy-note">
+              <p><strong>iOS n’utilise aucune donnée pour le pistage.</strong> L’application iOS ne demande pas l’autorisation App Tracking Transparency (ATT), ne déclare aucun texte d’usage du pistage ATT, demande uniquement des publicités non personnalisées et n’utilise pas la localisation précise pour le ciblage publicitaire.</p>
+            </div>
+            <p>Apple, Google, RevenueCat et d’autres prestataires peuvent associer des informations à leurs propres comptes de boutique, de facturation ou de service, selon leurs pratiques de confidentialité distinctes. Leur traitement est régi par leurs politiques et ne signifie pas que SpeedGuard crée un profil de compte.</p>
+          </section>
+
+          <section id="monitoring">
+            <h2>4. Localisation, traces et recherche des limitations de vitesse</h2>
+            <p>SpeedGuard utilise la localisation précise uniquement pour le fonctionnement de l’application&nbsp;: suivre la vitesse, détecter la route actuelle, demander les données de limitation de vitesse, évaluer les alertes et maintenir une session démarrée par l’utilisateur. <strong>SpeedGuard n’utilise jamais la localisation au premier plan ni en arrière-plan pour le ciblage publicitaire.</strong></p>
+            <p>Les requêtes protégées de limitation de vitesse envoyées à l’infrastructure backend de SpeedGuard peuvent inclure au moins deux points de latitude et de longitude récents, en ordre chronologique, la vitesse GPS, le cap, la précision, les horodatages ou le moment de la requête, un jeton d’installation aléatoire servant au diagnostic de la passerelle et à la limitation du débit, une preuve Firebase App Check et d’autres métadonnées de requête de base. Les requêtes HERE Premium peuvent aussi inclure l’identifiant d’utilisateur d’application RevenueCat nécessaire pour vérifier un droit SpeedGuard Pro.</p>
+            <p>Le rattachement à la carte (map matching) fondé sur Valhalla identifie la route actuelle. Sur iOS, les données Valhalla de confiance peuvent fournir les limitations de la version gratuite, tandis que HERE fait autorité pour les limitations, alertes et annonces affichées en Premium. Sur Android, HERE peut fournir une solution de repli Premium lorsque la source principale ne renvoie pas de données de limitation de vitesse. Les requêtes passent par des services protégés de SpeedGuard&nbsp;; l’application n’expose pas la configuration privée des services.</p>
+          </section>
+
+          <section id="platforms">
+            <h2>5. Différences de suivi entre iOS et Android</h2>
+            <div class="platform-grid">
+              <div class="platform-card">
+                <h3>iOS</h3>
+                <p>Le suivi gratuit s’arrête lorsque SpeedGuard quitte le premier plan ou que l’iPhone se verrouille. Le suivi Premium peut continuer lorsque l’application est en arrière-plan ou que l’écran est éteint, uniquement après que vous avez démarré le suivi et accordé l’autorisation de localisation iOS requise, compatible avec l’arrière-plan. Vous pouvez arrêter le suivi dans l’application.</p>
+              </div>
+              <div class="platform-card">
+                <h3>Android</h3>
+                <p>Le suivi gratuit est limité au premier plan ou au mode image dans l’image d’Android et s’arrête lorsque l’application passe en arrière-plan sans image dans l’image ou que l’écran se verrouille. Le suivi Premium peut continuer lorsque l’application est réduite ou que l’écran est éteint, après que vous l’avez démarré manuellement ou, si vous avez opté pour cette fonction, après la connexion Bluetooth de la voiture sélectionnée, en utilisant les autorisations de localisation d’Android et une notification de service au premier plan. Le suivi peut être arrêté dans l’application ou depuis les commandes du service au premier plan.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="providers">
+            <h2>6. Prestataires de services et communication de données</h2>
+            <p>SpeedGuard peut communiquer les données décrites ci-dessus à des prestataires, uniquement dans la mesure nécessaire aux fins suivantes&nbsp;:</p>
+            <ul>
+              <li><strong>Infrastructure backend de SpeedGuard</strong> pour la recherche protégée des limitations de vitesse, la vérification des droits d’accès, la sécurité des requêtes, les diagnostics, la limitation du débit et la prévention des abus.</li>
+              <li><strong>Valhalla</strong> pour la détection de la route, le rattachement à la carte et les résultats de limitation de vitesse pris en charge.</li>
+              <li><strong>HERE</strong> pour les résultats de limitation de vitesse Premium, comme décrit ci-dessus.</li>
+              <li><strong>Firebase Analytics et Crashlytics</strong> pour les analyses de produit configurées, les rapports de plantage, les informations de performance et les diagnostics.</li>
+              <li><strong>Firebase App Check</strong> pour la vérification et la sécurité des requêtes de l’application et de la passerelle.</li>
+              <li><strong>Google UMP et AdMob</strong> pour les choix de consentement applicables et la publicité par bannières destinée aux utilisateurs éligibles de la version gratuite.</li>
+              <li><strong>App Store d’Apple et StoreKit</strong> pour les produits iOS, les achats, les abonnements, les restaurations et l’administration de la facturation.</li>
+              <li><strong>Google Play Billing</strong> pour les produits Android, les achats, les abonnements, les restaurations et l’administration de la facturation.</li>
+              <li><strong>RevenueCat</strong> pour les informations de produit, les achats, l’état des abonnements, les droits d’accès, les paywalls et les fonctionnalités du Customer Center.</li>
+              <li><strong>SDK Transistorsoft Background Geolocation</strong> pour le suivi de la localisation sur l’appareil et la prise en charge des sessions.</li>
+              <li><strong>SDK TikTok App Events</strong>, uniquement s’il est activé dans une version Android, pour les événements Android limités et la mesure publicitaire décrits ci-dessus. Il n’est pas intégré à iOS.</li>
+              <li><strong>Postmark</strong> pour l’envoi des e-mails de confirmation, de récupération, de désabonnement et de rapport quotidien lorsque les rapports de conduite automatiques sont activés. Le suivi des ouvertures et des liens est désactivé par la configuration de SpeedGuard, bien que Postmark traite tout de même les informations de message et de distribution nécessaires pour fournir le service d’e-mail.</li>
+              <li><strong>Cloudflare Web Analytics</strong>, sur le site web speedguard.net uniquement, pour compter les visites de pages. Il n’utilise aucun cookie, et Cloudflare indique qu’il ne collecte ni n’utilise les données personnelles des visiteurs.</li>
+            </ul>
+            <p>Des informations peuvent également être communiquées lorsque la loi l’exige, pour protéger des droits ou la sécurité, pour enquêter sur des abus, ou dans le cadre d’un transfert d’activité, sous réserve de la loi applicable. Nous attendons des prestataires tiers qu’ils traitent les informations conformément à leurs conditions, politiques de confidentialité, contrats et obligations de protection des données applicables.</p>
+            <p><strong>SpeedGuard ne vend ni données personnelles ni données personnelles sensibles.</strong></p>
+          </section>
+
+          <section id="retention">
+            <h2>7. Stockage local et conservation</h2>
+            <h3>Informations sur votre appareil</h3>
+            <p>SpeedGuard peut enregistrer sur votre appareil les paramètres et préférences, la langue, l’état de l’accueil et de l’accord en vigueur, l’état de la présentation des autorisations, un jeton d’installation aléatoire, le niveau d’abonnement, l’identifiant d’utilisateur d’application RevenueCat, des données temporaires de continuité des limitations de vitesse et l’état de récupération d’une session de suivi active. iOS peut aussi conserver l’éligibilité à la promotion d’essai, des marqueurs d’analyse à usage unique et une file d’attente de nouvelles tentatives limitée à 100 événements d’analyse au maximum, figurant sur une liste d’autorisation. Android peut conserver les résumés de trajets terminés décrits ci-dessus.</p>
+            <p>Les informations de session temporaires sont supprimées ou remplacées lorsque l’application arrête ou nettoie une session. Les utilisateurs Android peuvent supprimer un résumé de trajet terminé individuel ou utiliser «&nbsp;Tout effacer&nbsp;». Effacer les données de l’application sur Android supprime les données locales gérées par l’application. La désinstallation de l’application supprime en général les données d’application stockées localement sur les deux plateformes, sous réserve du comportement des sauvegardes et restaurations d’iOS, d’Android, du nuage ou de l’appareil.</p>
+
+            <h3>Conservation par le backend et les prestataires</h3>
+            <p>Les journaux et diagnostics du backend de SpeedGuard peuvent être conservés uniquement dans la mesure raisonnablement nécessaire au fonctionnement, à la sécurité, au débogage, à la limitation du débit, à la prévention des abus et au respect des obligations légales. SpeedGuard ne publie pas de durée de conservation fixe, car la durée applicable dépend de l’enregistrement concerné et du besoin opérationnel ou légal.</p>
+            <p>Pour les rapports de conduite automatiques, les configurations non confirmées, les événements de trajet en file d’attente et les compteurs de prévention des abus, calculés avec une clé, liés à la configuration ou à la confirmation, sont conservés jusqu’à 7 jours. Les contenus d’événements de trajet sont supprimés immédiatement après une tentative d’envoi finale réussie ou ambiguë. Les accusés d’opération d’idempotence sont conservés jusqu’à 35 jours, les configurations suspendues jusqu’à 30 jours et les métadonnées de distribution jusqu’à 90 jours. Une demande de suppression protégée supprime la configuration et les données de rapport des systèmes actifs dans un délai de 24 heures. Les sauvegardes chiffrées expirent sous 30 jours, et les enregistrements de suppression sont rejoués avant qu’une sauvegarde restaurée puisse servir des données de rapport. Les enregistrements de blocage d’envoi chez le prestataire peuvent être conservés dans la mesure raisonnablement nécessaire pour respecter les obligations de ne plus envoyer en cas de désabonnement, de rebond ou de plainte.</p>
+            <p>Firebase, AdMob, Apple, Google Play, RevenueCat, HERE, Postmark, les exploitants du service Valhalla et tout service TikTok Android activé peuvent conserver des données selon leurs propres politiques, paramètres de compte, contrats et obligations légales. Une demande de suppression adressée à SpeedGuard ne supprime pas automatiquement les informations qu’une boutique ou un prestataire doit conserver de façon indépendante, y compris les enregistrements de transactions.</p>
+          </section>
+
+          <section id="choices">
+            <h2>8. Vos choix en matière de confidentialité</h2>
+            <ul>
+              <li>Arrêtez le suivi à tout moment dans l’application&nbsp;; les utilisateurs Android peuvent aussi utiliser les commandes du service au premier plan.</li>
+              <li>Modifiez ou révoquez l’autorisation de localisation dans les réglages de l’appareil iOS ou Android. Les fonctionnalités de suivi peuvent ne pas fonctionner sans l’accès requis.</li>
+              <li>Gérez ou résiliez les abonnements iOS via l’App Store et les abonnements Android via Google Play. Le Customer Center de RevenueCat peut aussi être disponible dans l’application.</li>
+              <li>Utilisez les options de confidentialité de Google UMP lorsqu’elles sont proposées pour gérer les choix de consentement publicitaire applicables.</li>
+              <li>Révoquez ou modifiez le consentement aux analyses ou à la publicité lorsque l’application, le prestataire, l’appareil ou l’interface de consentement régionale le permet.</li>
+              <li>Supprimez les résumés de trajets Android individuellement ou en utilisant «&nbsp;Tout effacer&nbsp;».</li>
+              <li>Désactivez à tout moment le suivi automatique par Bluetooth sur Android, utilisez «&nbsp;I'm a passenger&nbsp;» pour un déplacement, ou retirez la voiture sélectionnée.</li>
+              <li>Choisissez de créer ou non des sauvegardes chiffrées ou des exportations CSV, ainsi que l’endroit où les enregistrer ou les partager.</li>
+              <li>Mettez en pause les rapports de conduite automatiques, modifiez et reconfirmez le destinataire, demandez la récupération du code PIN par e-mail du destinataire, supprimez les données de rapport dans le nuage depuis les commandes protégées des rapports, ou désabonnez-vous depuis un e-mail de rapport.</li>
+              <li>Demandez l’accès aux informations contrôlées par SpeedGuard ou leur suppression en écrivant à <a href="mailto:info@vehiclespeedingguard.com">info@vehiclespeedingguard.com</a>.</li>
+              <li>Désinstallez l’application pour supprimer les données d’application stockées localement, sous réserve du comportement des sauvegardes de l’appareil et du nuage.</li>
+            </ul>
+          </section>
+
+          <section id="deletion">
+            <h2>9. Demandes d’accès et de suppression de données</h2>
+            <p>Pour demander l’accès aux informations contrôlées par SpeedGuard ou leur suppression, écrivez à <a href="mailto:info@vehiclespeedingguard.com?subject=Privacy%20Request">info@vehiclespeedingguard.com</a> en indiquant comme objet <strong>Privacy Request</strong> (objet à conserver en anglais), et précisez si vous demandez l’accès, la rectification ou la suppression.</p>
+            <p>Comme SpeedGuard n’exige aucun compte dans l’application, certaines informations n’existent que sur votre appareil et nous ne pouvons ni les retrouver ni les supprimer. Pour nous aider à retrouver les enregistrements applicables dans le backend ou chez les prestataires, nous pouvons vous demander votre plateforme, la version de l’application, les dates approximatives d’utilisation et, uniquement lorsque c’est pertinent, l’identifiant d’installation aléatoire, l’identifiant d’utilisateur d’application RevenueCat ou la référence de transaction de la boutique affichés par l’application ou la boutique. N’envoyez pas de mots de passe, de données complètes de carte de paiement, de clés privées, de clés d’API ni d’informations sensibles sans rapport.</p>
+            <p>Nous pouvons prendre des mesures raisonnables pour vérifier que la demande vous concerne. Nous rechercherons dans les systèmes que nous contrôlons, répondrons comme l’exige la loi applicable, et supprimerons ou désidentifierons les informations éligibles, sauf si leur conservation est exigée pour la sécurité, la prévention de la fraude, les transactions, le respect des obligations légales ou une autre finalité licite. Nous pouvons vous orienter vers Apple, Google, RevenueCat ou un autre prestataire lorsque ce prestataire contrôle de façon indépendante l’enregistrement demandé.</p>
+          </section>
+
+          <section id="safeguards">
+            <h2>10. Sécurité et traitement international</h2>
+            <p>SpeedGuard utilise des garanties telles que HTTPS lorsqu’il est pris en charge, les autorisations de la plateforme pour l’accès aux fonctions sensibles de l’appareil, Firebase App Check pour la protection des requêtes, la limitation du débit et des schémas d’événements d’analyse restreints. Aucune méthode de transmission ou de stockage n’est totalement sûre, et nous ne pouvons donc pas garantir une sécurité absolue.</p>
+            <p>SpeedGuard et ses prestataires peuvent traiter des informations au Canada, aux États-Unis et dans d’autres pays où ils exercent leurs activités. Ces pays peuvent avoir des lois de protection des données différentes de celles de votre lieu de résidence. Nous attendons des prestataires qu’ils appliquent les garanties légales applicables et respectent leurs obligations contractuelles et de protection des données.</p>
+          </section>
+
+          <section id="children">
+            <h2>11. Confidentialité des enfants</h2>
+            <p>SpeedGuard s’adresse aux conducteurs titulaires d’un permis et ne vise pas les enfants. Nous ne collectons pas sciemment de données personnelles auprès d’enfants. Si vous pensez qu’un enfant a fourni des données personnelles via SpeedGuard, écrivez à <a href="mailto:info@vehiclespeedingguard.com">info@vehiclespeedingguard.com</a> afin que nous puissions les examiner et les supprimer le cas échéant.</p>
+          </section>
+
+          <section id="policies">
+            <h2>12. Politiques de confidentialité de tiers</h2>
+            <p>Consultez les politiques des principaux prestataires pour en savoir plus sur leurs pratiques&nbsp;:</p>
+            <ul class="policy-links">
+              <li><a href="https://www.apple.com/legal/privacy/">Politique de confidentialité d’Apple</a></li>
+              <li><a href="https://policies.google.com/privacy">Politique de confidentialité de Google</a></li>
+              <li><a href="https://firebase.google.com/support/privacy">Confidentialité et sécurité de Firebase</a></li>
+              <li><a href="https://www.revenuecat.com/privacy/">Politique de confidentialité de RevenueCat</a></li>
+              <li><a href="https://legal.here.com/en-gb/privacy">Politique de confidentialité de HERE</a></li>
+              <li><a href="https://www.tiktok.com/legal/privacy-policy">Politique de confidentialité de TikTok (Android uniquement, si activé)</a></li>
+              <li><a href="https://postmarkapp.com/privacy-policy">Politique de confidentialité de Postmark</a></li>
+            </ul>
+          </section>
+
+          <section id="changes">
+            <h2>13. Modifications de la présente politique</h2>
+            <p>Nous pouvons mettre à jour la présente politique de confidentialité de temps à autre pour refléter des changements de l’application, des prestataires ou des exigences légales. Nous publierons la politique révisée à la même adresse et mettrons à jour la date d’entrée en vigueur. Les modifications importantes peuvent aussi faire l’objet d’un avis dans l’application ou dans la boutique d’applications concernée.</p>
+            <p>Contact pour la confidentialité&nbsp;: <a href="mailto:info@vehiclespeedingguard.com">info@vehiclespeedingguard.com</a>.</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-guides" aria-label="Limitations dans les apps de navigation">
+      <p>Limitations dans les apps de navigation</p>
+      <a href="google-maps-limitation-de-vitesse.html">Google Maps&nbsp;: afficher la limitation</a>
+      <a href="apple-plans-limitation-de-vitesse.html">Apple Plans&nbsp;: afficher la limitation</a>
+      <a href="waze-limitation-de-vitesse.html">Waze&nbsp;: alerte de vitesse</a>
+    </nav>
+    <nav class="footer-guides" aria-label="Langues">
+      <p>Langues</p>
+      <a href="../privacy.html" lang="en" hreflang="en">English</a>
+      <a href="../de/datenschutz.html" lang="de" hreflang="de">Deutsch</a>
+      <a href="../fr/confidentialite.html" lang="fr" hreflang="fr" aria-current="page">Français</a>
+    </nav>
+    <div class="footer-wrap">
+      <div>
+        <p>L’application SpeedGuard est développée par 17920318 CANADA INC., une entreprise canadienne.</p>
+        <p>&copy; <span data-year>2026</span> 17920318 CANADA INC. Tous droits réservés.</p>
+      </div>
+      <nav class="footer-links" aria-label="Informations légales et assistance">
+        <a href="index.html">Accueil</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+        <a href="confidentialite-iphone.html">Confidentialité iPhone</a>
+        <a href="../terms.html">Conditions d’utilisation (anglais)</a>
+        <a href="assistance.html">Assistance</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>

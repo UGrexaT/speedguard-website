@@ -2182,6 +2182,24 @@ table {
   color: var(--green);
 }
 
+/* German and French pages: long words must wrap, not run off the page */
+
+html:lang(de) :is(h1, h2, h3),
+html:lang(fr) :is(h1, h2, h3) {
+  overflow-wrap: break-word;
+}
+
+html:lang(de) .page-header h1,
+html:lang(fr) .page-header h1 {
+  max-width: 24ch;
+  font-size: clamp(2.05rem, 5.4vw, 4rem);
+}
+
+html:lang(de) .platform-policy-link a,
+html:lang(fr) .platform-policy-link a {
+  flex: 0 1 auto;
+}
+
 /* Motion */
 
 @media (prefers-reduced-motion: no-preference) {

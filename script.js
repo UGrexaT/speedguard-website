@@ -17,7 +17,9 @@
     toggle.setAttribute("aria-expanded", String(open));
 
     if (navLabel) {
-      navLabel.textContent = open ? "Close" : "Menu";
+      navLabel.textContent = open
+        ? navLabel.dataset.labelClose || "Close"
+        : navLabel.dataset.labelOpen || "Menu";
     }
   }
 
