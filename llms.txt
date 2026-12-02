@@ -38,7 +38,17 @@ Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North Ame
 - Home: https://speedguard.net/
 - SpeedGuard for iPhone: https://speedguard.net/iphone.html
 - SpeedGuard for Android: https://speedguard.net/android.html
-- Does Google Maps or Waze warn you when you are speeding?: https://speedguard.net/speed-limit-alerts-google-maps-waze.html
+- Driving and speed limit guides (index): https://speedguard.net/guides.html
+- Do Google Maps, Waze or Apple Maps warn you about speeding?: https://speedguard.net/speed-limit-alerts-google-maps-waze.html
+- Google Maps speed limit not showing: https://speedguard.net/google-maps-speed-limit-not-showing.html
+- Apple Maps speed limit alerts: https://speedguard.net/apple-maps-speed-limit-alert.html
+- Waze speed limit alerts: https://speedguard.net/waze-speed-limit-alert.html
+- Ontario speeding fines chart and ticket calculator: https://speedguard.net/ontario-speeding-fines.html
+- Can you go 20 over in Ontario?: https://speedguard.net/can-you-go-20-over-ontario.html
+- Highway 401 speed limit map: https://speedguard.net/highway-401-speed-limit.html
+- 110 km/h highways in Ontario: https://speedguard.net/ontario-110-km-h-highways.html
+- Ontario demerit points: https://speedguard.net/ontario-demerit-points.html
+- Driving in Ontario for newcomers: https://speedguard.net/driving-in-ontario-newcomers.html
 - Android privacy policy: https://speedguard.net/privacy.html
 - iPhone privacy policy: https://speedguard.net/privacy-ios.html
 - Terms: https://speedguard.net/terms.html

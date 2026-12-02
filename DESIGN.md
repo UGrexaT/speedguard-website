@@ -32,7 +32,7 @@ with the product message.
 
 - `styles.css` defines tokens, components, motion, and responsive behavior.
 - `index.html` defines the marketing-page composition and layered hero.
-- `hero-car-cutout.png` is the approved transparent graphite-coupe hero render.
+- `hero-car-cutout.webp` is the approved transparent graphite-coupe hero render (the PNG is kept as its source).
 - `script.js` enhances the mobile menu and current year.
 - `fine-calculator.js` powers the Ontario fine calculator on
   `ontario-speeding-fines.html`.
@@ -93,7 +93,7 @@ The hero title uses a two-level lockup: “Vehicle” is smaller and
 
 - Sticky translucent near-black surface with a thin green light line.
 - Compact circular speedometer mark and two-line product wordmark.
-- Primary navigation: Home, iPhone, Android, Google Maps & Waze, and Support (owner, 2026-11-19: the app pages belong in the header). Privacy, iOS Privacy and Terms are in every page footer.
+- Primary navigation: Home, iPhone, Android, Google Maps & Waze, Guides, and Support. The nav fits on one line from 981px up; the Guides index is `guides.html`. Privacy, iOS Privacy and Terms are in every page footer.
 - Google Play and the App Store are presented as paired navigation actions.
 - At `980px` and below, links move into the existing accessible menu.
 
@@ -151,16 +151,34 @@ The hero title uses a two-level lockup: “Vehicle” is smaller and
   cause page-level horizontal scroll.
 - The fine calculator (`calc`, `fine-calculator.js`) uses red only for the
   stunt-driving state and amber for points and new-driver notes.
-- Every guide has one app box (`guide-cta`) with the store buttons, tagged
-  `utm_source=web&utm_campaign=seo` (Play via its `referrer` parameter), and
-  the amber "Speed-limit data may be missing" note.
+- Every guide has one app box (`guide-cta`) with the store buttons and the
+  amber "Speed-limit data may be missing" note.
 - FAQs use `details` elements and match the page's FAQPage structured data
   word for word.
 - Every fine names its scale: "on the ticket" (Schedule 43 set fine plus
   surcharge and costs) or "if convicted" (HTA s.128(14)). Facts come only
   from the social project's `producer/FACTS.md` and its cited sources.
-- Guide links appear in a `footer-guides` row on the home page and on every
-  guide page.
+- Guide links appear in three `footer-guides` rows (Ontario driving guides,
+  Speed limits in map apps, About the app) on the home page and on every guide
+  and app page.
+- `guides.html` is a plain index of every guide in two groups, built from the
+  `related-guides` list style. It has no FAQ.
+- Map figures (`map-figure`) show a simplified SVG map in a guide: first on the
+  Highway 401 page, after the list on the 110 km/h page (`map-figure-tall`, at
+  most 640px wide). The image links to the full SVG and scrolls
+  sideways on narrow phones so its labels stay readable. The SVG and PNG maps
+  in `maps/` are written by `node tools/build-maps.mjs`, which holds the
+  highway data in one place. `share.png` is the default link-preview image;
+  the two map pages use their own map PNG.
+- A five-part route strip (`route-segments-five`) stacks below 980px.
+
+### Store links and visit counter
+
+- Every visible Google Play and App Store link carries a source tag for its
+  page group: `app` (home, app, support and legal pages), `maps` (map-app
+  guides) or `ontario` (Ontario guides). JSON-LD keeps the clean store URLs.
+- Each page except `404.html` ends its `<head>` with the Cloudflare Web
+  Analytics beacon (no cookies).
 
 ## 6. Motion
 
