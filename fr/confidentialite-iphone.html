@@ -241,7 +241,7 @@
       <header class="page-header ios-policy-header">
         <p class="platform-label">Politique iOS</p>
         <h1>Politique de confidentialité de SpeedGuard</h1>
-        <p class="page-meta">Date d’entrée en vigueur&nbsp;: 14 octobre 2026</p>
+        <p class="page-meta">Date d’entrée en vigueur&nbsp;: 3 décembre 2026</p>
         <p class="page-meta">Cette traduction est fournie à titre d’information. Seule la <a href="../privacy-ios.html">version anglaise</a> fait foi.</p>
 
         <div class="ios-policy-intro">
@@ -252,7 +252,7 @@
         <section class="ios-summary" aria-labelledby="summary-heading">
           <h2 id="summary-heading">Résumé</h2>
           <p>SpeedGuard est une application de sensibilisation à la conduite qui utilise la localisation de l’appareil pour estimer la vitesse, identifier la route actuelle, rechercher les informations de limitation de vitesse disponibles et fournir des alertes. Elle ne remplace ni la signalisation en place, ni le code de la route, ni l’état de la chaussée, ni les instruments du véhicule, ni le jugement du conducteur.</p>
-          <p><strong>Nous ne vendons ni données personnelles ni données personnelles sensibles.</strong> SpeedGuard n’utilise pas la localisation pour le ciblage publicitaire. L’application iOS ne piste pas les utilisateurs d’une application ou d’un site web à l’autre (tracking), ne demande pas l’autorisation App Tracking Transparency (ATT) et demande uniquement des publicités non personnalisées.</p>
+          <p><strong>Nous ne vendons ni données personnelles ni données personnelles sensibles.</strong> SpeedGuard n’utilise pas la localisation pour le ciblage publicitaire. L’application iOS ne piste pas les utilisateurs d’une application ou d’un site web à l’autre (tracking), ne demande pas l’autorisation App Tracking Transparency (ATT) et demande uniquement des publicités non personnalisées. Elle permet toutefois à Apple d’indiquer si une installation fait suite à une annonce Apple Ads sur l’App Store (voir <a href="#apple-ads-attribution">«&nbsp;Attribution Apple Ads&nbsp;»</a> ci-dessous).</p>
           <p>Selon vos autorisations, l’état de votre abonnement, votre région et les services activés, SpeedGuard peut traiter&nbsp;:</p>
           <ul>
             <li>La localisation précise ou approximative de l’appareil et des mesures liées à la conduite pendant une session de suivi démarrée par l’utilisateur.</li>
@@ -318,6 +318,10 @@
             <h3>Données publicitaires</h3>
             <p>Les utilisateurs éligibles de la version gratuite peuvent recevoir une bannière publicitaire uniquement lorsque la publicité est activée, qu’un bloc d’annonces iOS de production est configuré et que la User Messaging Platform (UMP) de Google autorise une demande de publicité. Google AdMob peut traiter l’adresse IP, des informations de base sur l’appareil et le réseau, des identifiants limités à l’application ou publicitaires lorsque cela est permis, des informations sur les demandes et la diffusion de publicités, ainsi que les affichages, les clics ou d’autres interactions avec les publicités. Ces informations peuvent servir à la publicité de tiers et aux analyses.</p>
             <p>L’application iOS demande uniquement des publicités non personnalisées et refuse les signaux de consentement relatifs au stockage publicitaire, aux données utilisateur publicitaires, à la mesure et à la personnalisation. SpeedGuard ne demande pas l’autorisation ATT, ne déclare aucun texte d’usage du pistage ATT, n’utilise pas la localisation pour le ciblage publicitaire et n’intègre pas TikTok sur iOS.</p>
+
+            <h3 id="apple-ads-attribution">Attribution Apple Ads</h3>
+            <p>SpeedGuard peut faire de la publicité sur l’App Store au moyen d’Apple Ads. Pour savoir lesquelles de ces annonces mènent à des installations et à des abonnements, l’application iOS demande au framework AdServices d’Apple un jeton d’attribution une fois par installation, après l’acceptation du contrat d’utilisation, et l’envoie à RevenueCat. RevenueCat présente le jeton à Apple, et Apple indique si l’installation fait suite à une annonce Apple Ads et, le cas échéant, la campagne, le groupe d’annonces, le mot-clé, l’annonce, le pays ou la région, et s’il s’agissait d’un nouveau téléchargement ou d’un retéléchargement. RevenueCat conserve ces informations avec l’identifiant d’utilisateur d’application pseudonyme, ce qui permet à SpeedGuard de voir quelles campagnes et quels mots-clés mènent à des essais et à des abonnements.</p>
+            <p>Pour cela, SpeedGuard ne demande pas l’autorisation ATT, ne lit pas l’identifiant publicitaire (IDFA) et ne reçoit ni la date ni l’heure auxquelles une annonce a été touchée ou vue. L’attribution Apple Ads n’est pas partagée avec d’autres réseaux publicitaires ni avec des courtiers en données, et n’est pas combinée avec des données provenant d’applications ou de sites web d’autres entreprises.</p>
 
             <h3>Achats et abonnements</h3>
             <p>SpeedGuard propose des abonnements Premium mensuels et annuels à renouvellement automatique via l’App Store d’Apple. L’abonnement mensuel peut commencer par un essai d’introduction gratuit de trois jours pour les comptes App Store éligibles. Apple décide de l’éligibilité, et l’abonnement se renouvelle au prix mensuel normal, sauf annulation avant la fin de l’essai. Apple traite le paiement et les données de carte de paiement&nbsp;; SpeedGuard ne reçoit pas les informations complètes de carte de paiement. RevenueCat aide l’application à afficher, vérifier, restaurer et gérer l’accès Premium.</p>
@@ -404,6 +408,7 @@
               <li>Fournir, vérifier, gérer et restaurer l’accès à l’abonnement Premium.</li>
               <li>Vérifier l’intégrité de l’application, protéger les services de passerelle, prévenir les abus et appliquer la limitation du débit.</li>
               <li>Diffuser et évaluer la publicité par bannières non personnalisée destinée aux utilisateurs éligibles.</li>
+              <li>Mesurer quelles campagnes Apple Ads et quels mots-clés mènent à des installations, à des essais et à des abonnements.</li>
               <li>Diagnostiquer les plantages et les défaillances, surveiller les performances et comprendre l’usage du produit figurant sur une liste d’autorisation.</li>
               <li>Assurer l’assistance, respecter la loi et satisfaire aux exigences de l’App Store.</li>
             </ul>
@@ -417,7 +422,7 @@
               <li><strong>Services reposant sur Valhalla</strong> pour la détection de la route, le rattachement à la carte et les résultats de limitation de vitesse pris en charge.</li>
               <li><strong>HERE Technologies</strong> pour le rattachement à la route et la vérification des limitations de vitesse Premium, à partir des coordonnées récentes de la trace et des données associées d’horodatage et de cap que la passerelle de SpeedGuard transmet.</li>
               <li><strong>Firebase et Google</strong> pour App Check, les analyses configurées, Performance, Remote Config, les rapports de plantage, les diagnostics, l’UMP et les bannières AdMob non personnalisées destinées aux utilisateurs éligibles.</li>
-              <li><strong>Apple et RevenueCat</strong> pour le traitement des achats d’abonnements App Store, la vérification des droits d’accès, la restauration et la gestion des abonnements.</li>
+              <li><strong>Apple et RevenueCat</strong> pour le traitement des achats d’abonnements App Store, la vérification des droits d’accès, la restauration, la gestion des abonnements et l’attribution Apple Ads.</li>
               <li><strong>Postmark</strong> pour les e-mails de rapport facultatifs, la confirmation, la récupération et le blocage d’envoi.</li>
               <li><strong>Cloudflare Web Analytics</strong>, sur le site web speedguard.net uniquement, pour compter les visites de pages. Il n’utilise aucun cookie, et Cloudflare indique qu’il ne collecte ni n’utilise les données personnelles des visiteurs.</li>
               <li><strong>Transistorsoft Background Geolocation</strong> pour le suivi de la localisation sur l’appareil et la prise en charge des sessions.</li>

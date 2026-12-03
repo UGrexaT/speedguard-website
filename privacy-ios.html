@@ -238,7 +238,7 @@
       <header class="page-header ios-policy-header">
         <p class="platform-label">iOS policy</p>
         <h1>SpeedGuard Privacy Policy</h1>
-        <p class="page-meta">Effective date: October 14, 2026</p>
+        <p class="page-meta">Effective date: December 3, 2026</p>
 
         <div class="ios-policy-intro">
           <p>SpeedGuard (&ldquo;SpeedGuard,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) is operated by <strong>17920318 CANADA INC.</strong>, which is also the developer and privacy contact.</p>
@@ -248,7 +248,7 @@
         <section class="ios-summary" aria-labelledby="summary-heading">
           <h2 id="summary-heading">Summary</h2>
           <p>SpeedGuard is a driving-awareness app that uses device location to estimate speed, identify the current road, look up available speed-limit information, and provide alerts. It does not replace posted signs, traffic laws, road conditions, vehicle instruments, or driver judgment.</p>
-          <p><strong>We do not sell personal information or sensitive personal information.</strong> SpeedGuard does not use location for advertising targeting. The iOS app does not track users across apps or websites, does not request App Tracking Transparency (ATT) permission, and requests non-personalized ads only.</p>
+          <p><strong>We do not sell personal information or sensitive personal information.</strong> SpeedGuard does not use location for advertising targeting. The iOS app does not track users across apps or websites, does not request App Tracking Transparency (ATT) permission, and requests non-personalized ads only. It does let Apple report whether an installation followed an Apple Ads ad on the App Store (see <a href="#apple-ads-attribution">&ldquo;Apple Ads Attribution&rdquo;</a> below).</p>
           <p>Depending on your permissions, your subscription status, your region, and which services are enabled, SpeedGuard may process:</p>
           <ul>
             <li>Precise or approximate device location and driving-related readings while a user-started monitoring session is active.</li>
@@ -314,6 +314,10 @@
             <h3>Advertising Data</h3>
             <p>Eligible free users may receive a banner ad only when advertising is enabled, a production iOS ad unit is configured, and Google's User Messaging Platform (UMP) authorizes an ad request. Google AdMob may process IP address, basic device and network information, app-bounded or advertising identifiers where permitted, ad request and delivery information, and ad views, clicks, or other interactions. This information may be used for third-party advertising and analytics.</p>
             <p>The iOS app requests non-personalized ads only and denies advertising storage, advertising user-data, measurement, and personalization consent signals. SpeedGuard does not request ATT permission, does not declare an ATT tracking usage string, does not use location for ad targeting, and does not integrate TikTok on iOS.</p>
+
+            <h3 id="apple-ads-attribution">Apple Ads Attribution</h3>
+            <p>SpeedGuard may advertise on the App Store through Apple Ads. To learn which of those ads lead people to install and subscribe, the iOS app asks Apple's AdServices framework for an attribution token once per installation, after the User Agreement is accepted, and sends it to RevenueCat. RevenueCat presents the token to Apple, and Apple reports whether the installation followed an Apple Ads ad and, if so, the campaign, ad group, keyword, ad, country or region, and whether it was a new download or a redownload. RevenueCat keeps this with the pseudonymous app user identifier, so SpeedGuard can see which campaigns and keywords lead to trials and subscriptions.</p>
+            <p>SpeedGuard does not request ATT permission for this, does not read the advertising identifier (IDFA), and does not receive the date or time an ad was tapped or viewed. Apple Ads attribution is not shared with other advertising networks or data brokers and is not combined with data from other companies' apps or websites.</p>
 
             <h3>Purchases and Subscriptions</h3>
             <p>SpeedGuard offers monthly and yearly auto-renewing Premium subscriptions through Apple's App Store. The monthly plan may start with a free three-day introductory trial for eligible App Store accounts. Apple decides eligibility, and the subscription renews at the regular monthly price unless canceled before the trial ends. Apple processes payment and payment-card details; SpeedGuard does not receive full payment-card information. RevenueCat helps the app display, verify, restore, and manage Premium access.</p>
@@ -400,6 +404,7 @@
               <li>Provide, verify, manage, and restore Premium subscription access.</li>
               <li>Verify app integrity, protect gateway services, prevent abuse, and enforce rate limits.</li>
               <li>Deliver and evaluate eligible non-personalized banner advertising.</li>
+              <li>Measure which Apple Ads campaigns and keywords lead to installs, trials, and subscriptions.</li>
               <li>Diagnose crashes and failures, monitor performance, and understand allowlisted product use.</li>
               <li>Provide support, comply with law, and meet App Store requirements.</li>
             </ul>
@@ -413,7 +418,7 @@
               <li><strong>Valhalla-backed services</strong> for road detection, map matching, and supported speed-limit results.</li>
               <li><strong>HERE Technologies</strong> for Premium road matching and speed-limit verification, using recent trace coordinates and related timing and heading data that the SpeedGuard gateway forwards.</li>
               <li><strong>Firebase and Google</strong> for App Check, configured analytics, Performance, Remote Config, crash reporting, diagnostics, UMP, and eligible non-personalized AdMob banners.</li>
-              <li><strong>Apple and RevenueCat</strong> for App Store subscription purchase processing, entitlement verification, restoration, and subscription management.</li>
+              <li><strong>Apple and RevenueCat</strong> for App Store subscription purchase processing, entitlement verification, restoration, subscription management, and Apple Ads attribution.</li>
               <li><strong>Postmark</strong> for optional reporting emails, confirmation, recovery, and delivery suppression.</li>
               <li><strong>Cloudflare Web Analytics</strong>, on the speedguard.net website only, to count page visits. It uses no cookies, and Cloudflare says it does not collect or use visitors' personal data.</li>
               <li><strong>Transistorsoft Background Geolocation</strong> for on-device location monitoring and session support.</li>
