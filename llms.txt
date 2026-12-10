@@ -1,5 +1,7 @@
 # SpeedGuard: Speed Limit Alerts
 
+Last updated: 2026-12-09.
+
 > SpeedGuard: Speed Limit Alerts is a speed limit app and GPS speedometer for iPhone and Android. It shows the posted speed limit next to your GPS speed, where map data is available, and warns you by voice or a repeating chime when you go over. It has no map and needs no navigation or destination: open it and drive.
 
 Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North America and Europe. Website: https://speedguard.net/
@@ -15,7 +17,7 @@ Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North Ame
 
 ## What it does
 - Shows your GPS speed next to the posted speed limit, where map data is available.
-- Voice alert ("Speeding") or a repeating chime the moment you go over.
+- Voice alert ("Speeding") in a natural-sounding voice (24 languages), or a warm repeating chime, the moment you go over.
 - You choose how far over the limit the alert starts, with separate city and highway settings: 0 to 3 mph (0 to 5 km/h) on Free, up to 20 mph in the city and 25 mph on the highway (30 and 40 km/h) with Premium.
 - Spoken announcement when the speed limit or street changes.
 - Works in mph or km/h, in 73 languages.
@@ -23,10 +25,10 @@ Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North Ame
 
 ## Free and Premium
 - Android, Free: works while SpeedGuard is on screen, including a floating (picture-in-picture) speedometer over other apps such as navigation or music apps. Has ads. Speed limits come from community-maintained map data.
-- Android, Premium (monthly or yearly): keeps monitoring with the screen off or the app in the background, wider alert ranges, speed limits confirmed with professional map data, no ads. On Android 12 and later it can start monitoring when the phone connects to the car's Bluetooth.
+- Android, Premium (monthly or yearly): keeps monitoring with the screen off or the app in the background, wider alert ranges, speed limits confirmed with professional map data, no ads. On Android 12 and later it can start monitoring when the phone connects to the car's Bluetooth. Also Supervisor mode: a parent or fleet manager can lock the alert settings, drive reports and resets behind a PIN.
 - iPhone, Free: works only while SpeedGuard is open on screen. Has ads. Speed limits come from community-maintained map data.
-- iPhone, Premium (monthly or yearly): keeps monitoring with the screen locked or the app in the background (needs Location set to "Always"), wider alert ranges, speed limits confirmed with professional map data, no ads.
-- Eligible new users can try Premium free for 3 days on the monthly plan. In the US the price is $4.99 a month or $49.99 a year; the price in your store is shown before you buy.
+- iPhone, Premium (monthly or yearly): keeps monitoring with the screen locked or the app in the background (needs Location set to "Always"), wider alert ranges, speed limits confirmed with professional map data, no ads. Also Supervisor mode: a parent or fleet manager can lock the alert settings, drive reports and resets behind a PIN.
+- Eligible new users can try Premium free for 3 days on the monthly plan. In the US the price is $4.99 a month or $49.99 a year. In Canada the price is CA$4.99 a month or CA$49.99 a year; the price in your store is shown before you buy.
 
 ## What it does not do
 - It does not detect speed cameras or police.
