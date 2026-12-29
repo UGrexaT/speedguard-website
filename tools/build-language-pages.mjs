@@ -118,7 +118,7 @@ function page(l) {
             <span class="store-label"><small>${h.appStoreSmall}</small><strong>App Store</strong></span>
           </a>
         </div>`;
-  const note = h.storeNote ? `\n        <p class="table-note">${h.storeNote}</p>` : "";
+  const note = h.storeNote ? `\n        <p class="store-note">${h.storeNote}</p>` : "";
   const row = (...cells) => `                  <tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
   const privacy = h.dataP2
     .replace("{privacyAndroid}", `<a href="../privacy.html">${h.privacyAndroid}</a>`)
