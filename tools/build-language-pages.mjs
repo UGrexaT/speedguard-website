@@ -111,11 +111,11 @@ function page(l) {
   const stores = () => `<div class="cta-actions" role="group" aria-label="${a.storesAria}">
           <a class="button store-button" href="${play}" aria-label="${a.playAria}">
             ${playMark}
-            <span class="store-label"><small>${h.playSmall}</small><strong>Google Play</strong></span>
+            <span class="store-label"><small>${h.playSmall}</small><strong>${l.playName || "Google Play"}</strong></span>
           </a>
           <a class="button store-button app-store-button" href="${apple}" aria-label="${a.appStoreAria}">
             ${appleMark}
-            <span class="store-label"><small>${h.appStoreSmall}</small><strong>App Store</strong></span>
+            <span class="store-label"><small>${h.appStoreSmall}</small><strong>${l.appStoreName || "App Store"}</strong></span>
           </a>
         </div>`;
   const note = h.storeNote ? `\n        <p class="store-note">${h.storeNote}</p>` : "";
