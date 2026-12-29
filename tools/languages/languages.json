@@ -1,0 +1,17 @@
+[
+  { "code": "es", "lang": "es", "hreflang": "es", "play": "es", "tag": "es", "currency": "EUR", "name": "Español", "app": "Límite de velocidad SpeedGuard", "speeding": "Exceso de velocidad", "supervisor": "Modo supervisor" },
+  { "code": "it", "lang": "it", "hreflang": "it", "play": "it", "tag": "it", "currency": "EUR", "name": "Italiano", "app": "SpeedGuard: Limite di velocità", "speeding": "Eccesso di velocità", "supervisor": "Modalità supervisore" },
+  { "code": "nl", "lang": "nl", "hreflang": "nl", "play": "nl", "tag": "nl", "currency": "EUR", "name": "Nederlands", "app": "SpeedGuard: Snelheidslimiet", "speeding": "Te hard rijden", "supervisor": "Toezichtmodus" },
+  { "code": "pl", "lang": "pl", "hreflang": "pl", "play": "pl", "tag": "pl", "currency": "PLN", "name": "Polski", "app": "SpeedGuard: Limit prędkości", "speeding": "Przekraczasz ograniczenie prędkości", "supervisor": "Tryb nadzoru" },
+  { "code": "pt", "lang": "pt-PT", "hreflang": "pt-PT", "play": "pt_PT", "tag": "pt", "currency": "EUR", "name": "Português", "app": "SpeedGuard: Limite Velocidade", "speeding": "Excesso de velocidade", "supervisor": "Modo supervisor" },
+  { "code": "sv", "lang": "sv", "hreflang": "sv", "play": "sv", "tag": "sv", "currency": "SEK", "name": "Svenska", "app": "SpeedGuard: Hastighetsgräns", "speeding": "För hög hastighet", "supervisor": "Tillsynsläge" },
+  { "code": "da", "lang": "da", "hreflang": "da", "play": "da", "tag": "da", "currency": "DKK", "name": "Dansk", "app": "SpeedGuard: Speed Limit Alerts", "speeding": "For høj fart", "supervisor": "Tilsynstilstand" },
+  { "code": "no", "lang": "nb", "hreflang": "no", "play": "no", "tag": "no", "currency": "NOK", "name": "Norsk", "app": "SpeedGuard: Speed Limit Alerts", "speeding": "For høy fart", "supervisor": "Tilsynsmodus" },
+  { "code": "fi", "lang": "fi", "hreflang": "fi", "play": "fi", "tag": "fi", "currency": "EUR", "name": "Suomi", "app": "SpeedGuard: Speed Limit Alerts", "speeding": "Ylinopeus", "supervisor": "Valvojatila" },
+  { "code": "cs", "lang": "cs", "hreflang": "cs", "play": "cs", "tag": "cs", "currency": "CZK", "name": "Čeština", "app": "SpeedGuard: Rychlostní limit", "speeding": "Překročení rychlosti", "supervisor": "Režim dohledu" },
+  { "code": "hu", "lang": "hu", "hreflang": "hu", "play": "hu", "tag": "hu", "currency": "HUF", "name": "Magyar", "app": "SpeedGuard: Sebességhatár", "speeding": "Gyorshajtás", "supervisor": "Felügyelői mód" },
+  { "code": "ro", "lang": "ro", "hreflang": "ro", "play": "ro", "tag": "ro", "currency": "RON", "name": "Română", "app": "SpeedGuard: Limită de viteză", "speeding": "Viteză depășită", "supervisor": "Mod supraveghetor" },
+  { "code": "el", "lang": "el", "hreflang": "el", "play": "el", "tag": "el", "currency": "EUR", "name": "Ελληνικά", "app": "SpeedGuard: Όριο ταχύτητας", "speeding": "Υπέρβαση ταχύτητας", "supervisor": "Λειτουργία επόπτη" },
+  { "code": "uk", "lang": "uk", "hreflang": "uk", "play": "uk", "tag": "ua", "currency": "UAH", "name": "Українська", "app": "SpeedGuard: Ліміт швидкості", "speeding": "Ви перевищуєте швидкість", "supervisor": "Режим супервайзера" },
+  { "code": "tr", "lang": "tr", "hreflang": "tr", "play": "tr", "tag": "tr", "currency": "TRY", "name": "Türkçe", "app": "SpeedGuard: Speed Limit Alerts", "speeding": "Hız sınırını aşıyorsunuz", "supervisor": "Denetmen modu" }
+]

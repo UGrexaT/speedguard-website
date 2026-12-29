@@ -1,6 +1,6 @@
 # SpeedGuard: Speed Limit Alerts
 
-Last updated: 2026-12-09.
+Last updated: 2026-12-28.
 
 > SpeedGuard: Speed Limit Alerts is a speed limit app and GPS speedometer for iPhone and Android. It shows the posted speed limit next to your GPS speed, where map data is available, and warns you by voice or a repeating chime when you go over. It has no map and needs no navigation or destination: open it and drive.
 
@@ -55,6 +55,21 @@ Made by 17920318 CANADA INC., a Canadian company. Built for drivers in North Ame
 - UK speeding fines, points and calculator: https://speedguard.net/uk-speeding-fines.html
 - German version (Deutsch): https://speedguard.net/de/
 - French version (Français): https://speedguard.net/fr/
+- Spanish version (Español): https://speedguard.net/es/
+- Italian version (Italiano): https://speedguard.net/it/
+- Dutch version (Nederlands): https://speedguard.net/nl/
+- Polish version (Polski): https://speedguard.net/pl/
+- Portuguese (Portugal) version (Português): https://speedguard.net/pt/
+- Swedish version (Svenska): https://speedguard.net/sv/
+- Danish version (Dansk): https://speedguard.net/da/
+- Norwegian version (Norsk): https://speedguard.net/no/
+- Finnish version (Suomi): https://speedguard.net/fi/
+- Czech version (Čeština): https://speedguard.net/cs/
+- Hungarian version (Magyar): https://speedguard.net/hu/
+- Romanian version (Română): https://speedguard.net/ro/
+- Greek version (Ελληνικά): https://speedguard.net/el/
+- Ukrainian version (Українська): https://speedguard.net/uk/
+- Turkish version (Türkçe): https://speedguard.net/tr/
 - Android privacy policy: https://speedguard.net/privacy.html
 - iPhone privacy policy: https://speedguard.net/privacy-ios.html
 - Terms: https://speedguard.net/terms.html

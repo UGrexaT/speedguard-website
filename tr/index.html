@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hız sınırı uygulaması: sesli uyarı | SpeedGuard</title>
+  <meta name="description" content="SpeedGuard, GPS hızınızı hız sınırının yanında gösterir ve sınırı aşınca sesli uyarır. Harita ve rota gerekmez. Android ve iPhone için.">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6794127435">
+  <link rel="canonical" href="https://speedguard.net/tr/">
+  <link rel="alternate" hreflang="en" href="https://speedguard.net/">
+  <link rel="alternate" hreflang="de" href="https://speedguard.net/de/">
+  <link rel="alternate" hreflang="fr" href="https://speedguard.net/fr/">
+  <link rel="alternate" hreflang="es" href="https://speedguard.net/es/">
+  <link rel="alternate" hreflang="it" href="https://speedguard.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://speedguard.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://speedguard.net/pl/">
+  <link rel="alternate" hreflang="pt-PT" href="https://speedguard.net/pt/">
+  <link rel="alternate" hreflang="sv" href="https://speedguard.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://speedguard.net/da/">
+  <link rel="alternate" hreflang="no" href="https://speedguard.net/no/">
+  <link rel="alternate" hreflang="fi" href="https://speedguard.net/fi/">
+  <link rel="alternate" hreflang="cs" href="https://speedguard.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://speedguard.net/hu/">
+  <link rel="alternate" hreflang="ro" href="https://speedguard.net/ro/">
+  <link rel="alternate" hreflang="el" href="https://speedguard.net/el/">
+  <link rel="alternate" hreflang="uk" href="https://speedguard.net/uk/">
+  <link rel="alternate" hreflang="tr" href="https://speedguard.net/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://speedguard.net/">
+  <meta property="og:title" content="SpeedGuard: Android ve iPhone için hız sınırı uygulaması">
+  <meta property="og:description" content="Hızınız hız sınırının yanında; sınırı aştığınızda konuşma veya sinyal sesiyle uyarı. Harita, rota ve varış noktası gerekmez.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://speedguard.net/tr/">
+  <meta property="og:image" content="https://speedguard.net/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SpeedGuard: Android ve iPhone için hız sınırı uygulaması">
+  <meta name="twitter:description" content="Hızınız hız sınırının yanında; sınırı aştığınızda konuşma veya sinyal sesiyle uyarı. Harita, rota ve varış noktası gerekmez.">
+  <meta name="twitter:image" content="https://speedguard.net/share.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://speedguard.net/#org",
+        "name": "17920318 CANADA INC.",
+        "alternateName": [
+          "SpeedGuard",
+          "Vehicle Speeding Guard",
+          "UGrexa Software"
+        ],
+        "url": "https://speedguard.net/",
+        "logo": "https://speedguard.net/app-icon.png"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://speedguard.net/tr/#android",
+        "name": "SpeedGuard: Speed Limit Alerts",
+        "alternateName": [
+          "SpeedGuard"
+        ],
+        "operatingSystem": "Android 7.0 or later",
+        "applicationCategory": "TravelApplication",
+        "inLanguage": "tr",
+        "description": "Android 7.0 veya sonrası için hız sınırı uygulaması ve GPS hız göstergesi. Harita verisinin bulunduğu yerlerde hızınızı hız sınırının yanında gösterir, konuşarak veya sinyal sesiyle uyarır. Ücretsiz sürümde navigasyon veya müzik uygulamanızın üzerinde duran yüzen bir hız göstergesi vardır.",
+        "installUrl": "https://play.google.com/store/apps/details?id=net.speedguard",
+        "sameAs": "https://play.google.com/store/apps/details?id=net.speedguard",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "publisher": {
+          "@id": "https://speedguard.net/#org"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://speedguard.net/tr/#iphone",
+        "name": "SpeedGuard: Speed Limit Alerts",
+        "alternateName": [
+          "SpeedGuard"
+        ],
+        "operatingSystem": "iOS 15.1 or later",
+        "applicationCategory": "TravelApplication",
+        "inLanguage": "tr",
+        "description": "iOS 15.1 veya sonrasını kullanan iPhone için hız sınırı uygulaması ve GPS hız göstergesi. Harita verisinin bulunduğu yerlerde hızınızı hız sınırının yanında gösterir, konuşarak veya sinyal sesiyle uyarır. Harita, rota ve varış noktası gerekmez.",
+        "installUrl": "https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435",
+        "sameAs": "https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "publisher": {
+          "@id": "https://speedguard.net/#org"
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Navigasyon olmadan çalışan bir hız sınırı uygulaması var mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet. SpeedGuard'da harita yoktur; rota veya varış noktası gerektirmez. Uygulama, harita verisinin bulunduğu yerlerde GPS hızınızı hız sınırının yanında gösterir ve konuşarak veya sinyal sesiyle uyarır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Uygulama Google Maps veya Waze ile birlikte de çalışır mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet. Android'de ücretsiz sürüm, navigasyon uygulamanızın üzerinde yüzen bir hız göstergesi gösterir. iPhone'da bunun için Premium gerekir, çünkü ücretsiz uygulama yalnızca ekranda açıkken çalışır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hız uyarısı nasıl çalışır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hız sınırını aştığınız anda uygulama “Hız sınırını aşıyorsunuz” der veya tekrarlanan bir sinyal sesi çalar. Uyarının sınırın ne kadar üzerinde başlayacağını şehir içi ve otoyol için ayrı ayrı siz seçersiniz. Ücretsiz sürümde 0 ila 5 km/h, Premium'da ise şehir içinde 30 km/h'ye, otoyolda 40 km/h'ye kadar ayarlanabilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Premium ne kadar ve ücretsiz deneme var mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Premium aylık veya yıllık olarak sunulur. Fiyatı satın almadan önce mağazada görürsünüz. Uygun yeni kullanıcılar, aylık abonelikle Premium'u 3 gün ücretsiz deneyebilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "SpeedGuard nerelerde bulunduğumu kaydeder mi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hayır. Sürüş geçmişi telefonunuzda kalır; GPS koordinatı, rota veya sokak adı içermez. En yüksek hız, ortalama hız, kat edilen mesafe ve sürüş puanı kaydedilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Bir hız sınırı eksik veya yanlışsa ne olur?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hız sınırları eksik, güncel olmayan veya yanlış olabilir. Geçici veya saate bağlı sınırlar görünmeyebilir. Her zaman geçerli olan trafik levhasıdır."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Cloudflare Web Analytics (no cookies) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "48ad3c85be33446488dc4461e764b59f"}'></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="SpeedGuard ana sayfası">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <path d="M5.5 20a10.5 10.5 0 0 1 21 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="m7.8 14.5 2 1m4-5.1.7 2.1m5.2-1.6-1 2m4.9 2.8-2 1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M16 20l6.3-7.1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="16" cy="20" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-copy"><span>Speed</span><strong>Guard</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span data-nav-label data-label-open="Menü" data-label-close="Kapat">Menü</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Ana gezinme">
+        <a href="index.html" aria-current="page">Ana sayfa</a>
+        <a href="#features">Özellikler</a>
+        <a href="#prices">Ücretsiz ve Premium</a>
+        <a href="#faq">Sorular</a>
+        <a href="../index.html" lang="en" hreflang="en">English</a>
+        <a class="nav-store" href="https://play.google.com/store/apps/details?id=net.speedguard&amp;hl=tr&amp;referrer=utm_source%3Dweb%26utm_medium%3Dorganic%26utm_campaign%3Dseo-tr" aria-label="SpeedGuard'ı Google Play'den edinin">Google Play</a>
+        <a class="nav-store nav-store-app" href="https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435?pt=129214629&amp;ct=web-tr&amp;mt=8" aria-label="SpeedGuard'ı App Store'dan edinin">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="content-page">
+    <div class="wrap">
+      <header class="page-header">
+        <p class="eyebrow">Hız sınırı uygulaması</p>
+        <h1>Hız sınırı uygulaması: hızınızı görün, sınırı aşınca uyarıyı duyun</h1>
+        <p class="lead">SpeedGuard, GPS hızınızı hız sınırının yanında gösterir ve hız sınırını aştığınız anda sizi sesli olarak uyarır. Android ve iPhone için.</p>
+        <div class="answer-box">
+          <span class="answer-label">Kısa yanıt</span>
+          <p>SpeedGuard: Speed Limit Alerts uygulaması, harita verisinin bulunduğu yerlerde GPS hızınızı hız sınırının yanında gösterir ve sınırı aştığınız anda konuşarak (“Hız sınırını aşıyorsunuz”) veya tekrarlanan bir sinyal sesiyle uyarır. Harita, rota veya varış noktası gerekmez: uygulamayı açın ve yola çıkın.</p>
+        </div>
+        <div class="cta-actions" role="group" aria-label="SpeedGuard'ı edinin">
+          <a class="button store-button" href="https://play.google.com/store/apps/details?id=net.speedguard&amp;hl=tr&amp;referrer=utm_source%3Dweb%26utm_medium%3Dorganic%26utm_campaign%3Dseo-tr" aria-label="SpeedGuard'ı Google Play'den edinin">
+            <span class="play-mark" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false">
+                              <path d="M5.2 3.8 15 12 5.2 20.2V3.8Z" fill="#15c76f"/>
+                              <path d="m15 12 2.9-2.4 2.2 1.4c.8.5.8 1.5 0 2l-2.2 1.4L15 12Z" fill="#ffcf45"/>
+                              <path d="m5.2 3.8 12.7 5.8L15 12 5.2 3.8Z" fill="#53b9ff"/>
+                              <path d="M5.2 20.2 15 12l2.9 2.4-12.7 5.8Z" fill="#ff5454"/>
+                            </svg>
+                          </span>
+            <span class="store-label"><small>Hemen edinin:</small><strong>Google Play</strong></span>
+          </a>
+          <a class="button store-button app-store-button" href="https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435?pt=129214629&amp;ct=web-tr&amp;mt=8" aria-label="SpeedGuard'ı App Store'dan edinin">
+            <span class="apple-mark" aria-hidden="true">
+                            <svg viewBox="0 0 384 512" focusable="false">
+                              <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 142.8 4 227.5 4 313.6c0 50.8 18.6 105.5 41.8 141.7 19.8 30.7 43.3 65.2 74.2 64 29.8-1.2 41-19.2 77-19.2 34.9 0 44.8 19.2 75.2 19.2 31.1-.5 56.9-34.6 76.7-65.4 22.9-33.4 32.4-65.7 32.9-67.3-67.8-32-64.1-93.9-63.1-95.9Zm-58.5-126.4c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 72 26.1 2 49.9-11.4 69.5-34.4Z" fill="currentColor"/>
+                            </svg>
+                          </span>
+            <span class="store-label"><small>İndirin:</small><strong>App Store</strong></span>
+          </a>
+        </div>
+        <p class="table-note">İki mağazadaki sayfalar İngilizcedir; uygulamanın kendisi Türkçedir.</p>
+        <p class="page-meta">28 Aralık 2026 itibarıyla · Her zaman trafik levhası geçerlidir</p>
+      </header>
+
+      <div class="legal-layout guide-layout">
+        <aside class="toc" aria-label="Bu sayfada">
+          <p>Bu sayfada</p>
+          <a href="#features">Uygulama ne yapar?</a>
+          <a href="#android">Android</a>
+          <a href="#iphone">iPhone</a>
+          <a href="#prices">Ücretsiz ve Premium</a>
+          <a href="#data">Verileriniz</a>
+          <a href="#which-app">Bu hangi uygulama?</a>
+          <a href="#faq">Sorular</a>
+        </aside>
+
+        <article class="legal-content guide-content">
+          <section id="features" aria-labelledby="features-title">
+            <h2 id="features-title">SpeedGuard ne yapar?</h2>
+            <ul>
+              <li>Harita verisinin bulunduğu yerlerde GPS hızınızı hız sınırının yanında gösterir.</li>
+              <li>Sınırı aştığınız anda doğal tınlayan bir sesle (“Hız sınırını aşıyorsunuz”, 24 dilde) veya yumuşak tonlu, tekrarlanan bir sinyalle uyarır.</li>
+              <li>Bir şey değiştiği anda yeni hız sınırını veya yeni sokağı sesli olarak söyler.</li>
+              <li>Uyarının sınırın ne kadar üzerinde başlayacağını şehir içi ve otoyol için ayrı ayrı siz seçersiniz.</li>
+              <li>Hızı km/h veya mph olarak gösterir ve 73 dilde kullanılabilir.</li>
+              <li>Harita, navigasyon veya varış noktası gerektirmez.</li>
+            </ul>
+          </section>
+
+          <section id="android" aria-labelledby="android-title">
+            <h2 id="android-title">Android için hız sınırı uygulaması</h2>
+            <p>SpeedGuard, Android 7.0 veya sonrasında çalışır. Ücretsiz sürüm, SpeedGuard ekranda görünürken çalışır. Buna, hızınızı ve sınırı navigasyon veya müzik uygulamanızın üzerinde küçük bir pencerede gösteren yüzen hız göstergesi (pencere içinde pencere) de dahildir.</p>
+            <p>Premium ile uygulama, ekran kapalıyken veya uygulama arka plandayken de izlemeye devam eder. Android 12 veya sonrasında Premium, telefon araca Bluetooth ile bağlanır bağlanmaz izlemeyi kendiliğinden de başlatabilir.</p>
+          </section>
+
+          <section id="iphone" aria-labelledby="iphone-title">
+            <h2 id="iphone-title">iPhone için hız sınırı uygulaması</h2>
+            <p>SpeedGuard, iOS 15.1 veya sonrasında çalışır. Ücretsiz uygulama yalnızca ekranda açıkken çalışır.</p>
+            <p>Premium ile uygulama, ekran kilitliyken veya başka bir uygulama açıkken de hızınızı izler. Bunun için konum erişimi “Her Zaman” olarak ayarlanmalıdır.</p>
+          </section>
+
+          <section aria-labelledby="cta-title">
+            <aside class="guide-cta" aria-labelledby="cta-title">
+              <p class="eyebrow"><span></span> iPhone ve Android için ücretsiz</p>
+              <h2 id="cta-title">SpeedGuard'ı edinin</h2>
+              <p>Başlamak ücretsizdir. Premium; arka planda izleme ve daha geniş uyarı aralıkları ekler, reklamları kaldırır. Fiyatı satın almadan önce mağazada görürsünüz.</p>
+              <div class="cta-actions" role="group" aria-label="SpeedGuard'ı edinin">
+          <a class="button store-button" href="https://play.google.com/store/apps/details?id=net.speedguard&amp;hl=tr&amp;referrer=utm_source%3Dweb%26utm_medium%3Dorganic%26utm_campaign%3Dseo-tr" aria-label="SpeedGuard'ı Google Play'den edinin">
+            <span class="play-mark" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false">
+                              <path d="M5.2 3.8 15 12 5.2 20.2V3.8Z" fill="#15c76f"/>
+                              <path d="m15 12 2.9-2.4 2.2 1.4c.8.5.8 1.5 0 2l-2.2 1.4L15 12Z" fill="#ffcf45"/>
+                              <path d="m5.2 3.8 12.7 5.8L15 12 5.2 3.8Z" fill="#53b9ff"/>
+                              <path d="M5.2 20.2 15 12l2.9 2.4-12.7 5.8Z" fill="#ff5454"/>
+                            </svg>
+                          </span>
+            <span class="store-label"><small>Hemen edinin:</small><strong>Google Play</strong></span>
+          </a>
+          <a class="button store-button app-store-button" href="https://apps.apple.com/app/speedguard-speed-limit-alerts/id6794127435?pt=129214629&amp;ct=web-tr&amp;mt=8" aria-label="SpeedGuard'ı App Store'dan edinin">
+            <span class="apple-mark" aria-hidden="true">
+                            <svg viewBox="0 0 384 512" focusable="false">
+                              <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 142.8 4 227.5 4 313.6c0 50.8 18.6 105.5 41.8 141.7 19.8 30.7 43.3 65.2 74.2 64 29.8-1.2 41-19.2 77-19.2 34.9 0 44.8 19.2 75.2 19.2 31.1-.5 56.9-34.6 76.7-65.4 22.9-33.4 32.4-65.7 32.9-67.3-67.8-32-64.1-93.9-63.1-95.9Zm-58.5-126.4c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 72 26.1 2 49.9-11.4 69.5-34.4Z" fill="currentColor"/>
+                            </svg>
+                          </span>
+            <span class="store-label"><small>İndirin:</small><strong>App Store</strong></span>
+          </a>
+        </div>
+              <p class="data-note">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22 20H2L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5m0 2.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span><strong>Hız sınırı verisi eksik olabilir.</strong> Veriler GPS kalitesine, harita kapsamına ve ağ bağlantısına bağlıdır; bazı yollarda eksik veya güncel olmayabilir. SpeedGuard hızınızı takip etmenize yardımcı olur, ancak trafik levhalarının yerini tutmaz. Her zaman levhalara, trafik kurallarına ve yol koşullarına uyun; uygulamayı yola çıkmadan önce ayarlayın.</span>
+              </p>
+            </aside>
+          </section>
+
+          <section id="prices" aria-labelledby="prices-title">
+            <h2 id="prices-title">Ücretsiz ve Premium karşılaştırması</h2>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr><th>&nbsp;</th><th>Ücretsiz</th><th>Premium (aylık veya yıllık)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Android</td><td>Yüzen hız göstergesi dahil, uygulama ekrandayken çalışır</td><td>Ekran kapalıyken veya arka planda da izler</td></tr>
+                  <tr><td>iPhone</td><td>Yalnızca uygulama ekranda açıkken çalışır</td><td>Ekran kilitliyken veya başka bir uygulama açıkken de izler (konum erişimi: “Her Zaman”)</td></tr>
+                  <tr><td>Uyarının başladığı değer</td><td>Sınırın 0 ila 5 km/h üzeri</td><td>Şehir içinde 30 km/h'ye, otoyolda 40 km/h'ye kadar</td></tr>
+                  <tr><td>Hız sınırları</td><td>Topluluk tarafından güncellenen harita verilerinden</td><td>Profesyonel harita verileriyle doğrulanır</td></tr>
+                  <tr><td>Reklamlar</td><td>Evet</td><td>Hayır</td></tr>
+                  <tr><td>Denetmen modu</td><td>Hayır</td><td>Ebeveynler veya filo yöneticileri uyarı ayarlarını, sürüş raporlarını ve sıfırlamayı PIN ile kilitler</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note">Uygun yeni kullanıcılar, aylık abonelikle Premium'u 3 gün ücretsiz deneyebilir. Fiyatı satın almadan önce mağazada görürsünüz.</p>
+          </section>
+
+          <section id="data" aria-labelledby="data-title">
+            <h2 id="data-title">Sürüşleriniz telefonunuzda kalır</h2>
+            <p>SpeedGuard sürüş geçmişinizi telefonunuza kaydeder: en yüksek hız, ortalama hız, kat edilen mesafe ve sürüş puanı. GPS koordinatları, rotalar ve sokak adları bu geçmişe kaydedilmez. Şifreli bir yedek oluşturabilir, yedeği geri yükleyebilir veya CSV dosyası dışa aktarabilirsiniz.</p>
+            <p>Tüm ayrıntılar şu sayfalarda: <a href="../privacy.html">Android gizlilik politikası (İngilizce)</a> ve <a href="../privacy-ios.html">iPhone gizlilik politikası (İngilizce)</a>.</p>
+          </section>
+
+          <section id="which-app" aria-labelledby="which-app-title">
+            <h2 id="which-app-title">Bu hangi SpeedGuard?</h2>
+            <p>Bu sayfa, Kanadalı bir şirket olan 17920318 CANADA INC. firmasının SpeedGuard: Speed Limit Alerts uygulaması hakkındadır. Uygulama Kuzey Amerika ve Avrupa'daki sürücüler için yapılmıştır ve 2026 yılına kadar “Vehicle Speeding Guard” adını taşıyordu.</p>
+            <p>Başka uygulamalar da SpeedGuard adını kullanıyor. Onlar başka şirketlere aittir ve bu uygulamayla hiçbir ilgileri yoktur.</p>
+          </section>
+
+          <section id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Sık sorulan sorular</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>Navigasyon olmadan çalışan bir hız sınırı uygulaması var mı?</summary>
+                <p>Evet. SpeedGuard'da harita yoktur; rota veya varış noktası gerektirmez. Uygulama, harita verisinin bulunduğu yerlerde GPS hızınızı hız sınırının yanında gösterir ve konuşarak veya sinyal sesiyle uyarır.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Uygulama Google Maps veya Waze ile birlikte de çalışır mı?</summary>
+                <p>Evet. Android'de ücretsiz sürüm, navigasyon uygulamanızın üzerinde yüzen bir hız göstergesi gösterir. iPhone'da bunun için Premium gerekir, çünkü ücretsiz uygulama yalnızca ekranda açıkken çalışır.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Hız uyarısı nasıl çalışır?</summary>
+                <p>Hız sınırını aştığınız anda uygulama “Hız sınırını aşıyorsunuz” der veya tekrarlanan bir sinyal sesi çalar. Uyarının sınırın ne kadar üzerinde başlayacağını şehir içi ve otoyol için ayrı ayrı siz seçersiniz. Ücretsiz sürümde 0 ila 5 km/h, Premium'da ise şehir içinde 30 km/h'ye, otoyolda 40 km/h'ye kadar ayarlanabilir.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Premium ne kadar ve ücretsiz deneme var mı?</summary>
+                <p>Premium aylık veya yıllık olarak sunulur. Fiyatı satın almadan önce mağazada görürsünüz. Uygun yeni kullanıcılar, aylık abonelikle Premium'u 3 gün ücretsiz deneyebilir.</p>
+              </details>
+              <details class="faq-item">
+                <summary>SpeedGuard nerelerde bulunduğumu kaydeder mi?</summary>
+                <p>Hayır. Sürüş geçmişi telefonunuzda kalır; GPS koordinatı, rota veya sokak adı içermez. En yüksek hız, ortalama hız, kat edilen mesafe ve sürüş puanı kaydedilir.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Bir hız sınırı eksik veya yanlışsa ne olur?</summary>
+                <p>Hız sınırları eksik, güncel olmayan veya yanlış olabilir. Geçici veya saate bağlı sınırlar görünmeyebilir. Her zaman geçerli olan trafik levhasıdır.</p>
+              </details>
+            </div>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-guides" aria-label="Diller">
+      <p>Diller</p>
+      <a href="../index.html" lang="en" hreflang="en">English</a>
+      <a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+      <a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+      <a href="../es/index.html" lang="es" hreflang="es">Español</a>
+      <a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+      <a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+      <a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+      <a href="../pt/index.html" lang="pt-PT" hreflang="pt-PT">Português</a>
+      <a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+      <a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+      <a href="../no/index.html" lang="nb" hreflang="no">Norsk</a>
+      <a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+      <a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+      <a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+      <a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+      <a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+      <a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+      <a href="../tr/index.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a>
+    </nav>
+    <div class="footer-wrap">
+      <div>
+        <p>SpeedGuard, Kanadalı bir şirket olan 17920318 CANADA INC. tarafından geliştirilmektedir.</p>
+        <p>&copy; <span data-year>2026</span> 17920318 CANADA INC. Tüm hakları saklıdır.</p>
+      </div>
+      <nav class="footer-links" aria-label="Yasal bilgiler ve yardım">
+        <a href="index.html" aria-current="page">Ana sayfa</a>
+        <a href="../privacy.html">Gizlilik (İngilizce)</a>
+        <a href="../privacy-ios.html">iPhone gizlilik (İngilizce)</a>
+        <a href="../terms.html">Koşullar (İngilizce)</a>
+        <a href="../support.html">Yardım (İngilizce)</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>
